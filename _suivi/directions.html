@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labo Perspectives · trois directions</title>
+<meta name="claude:search" content="Planche de trois directions artistiques pour la maquette du site d'un agenceur de laboratoires dentaires. Chaque direction montre sa palette avec contrastes mesurés, ses polices de titres et de texte, le plan de l'accueil et le moment de l'accueil en une phrase. Sert à choisir une direction avant la construction.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Onest:wght@400;500;600&family=Brygada+1918:ital,wght@0,500;0,600;1,500&family=Work+Sans:wght@400;500;600&family=Host+Grotesk:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#E9E7E2;color:#1d1d1f;font:15px/1.5 system-ui,sans-serif}
+.tete{padding:28px clamp(16px,4vw,48px) 18px;max-width:1320px;margin:auto}
+.tete h1{font:700 30px/1.1 system-ui,sans-serif;margin:0 0 8px}
+.tete p{margin:4px 0;max-width:90ch;color:#3a3a3c}
+.polices{background:#fff;border-radius:10px;padding:12px 16px;margin-top:12px;font-size:14px}
+.dirs{display:grid;gap:22px;padding:0 clamp(16px,4vw,48px) 48px;max-width:1320px;margin:auto}
+@media (min-width:1100px){.dirs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.dir{border-radius:14px;overflow:hidden;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.haut{padding:22px 22px 26px}
+.etiq{font-size:13px;opacity:.85;margin-bottom:10px}
+.specimen{margin:6px 0 12px}
+.texte{font-size:16px;margin:0 0 16px;max-width:60ch}
+.btn{display:inline-block;padding:12px 18px;border-radius:999px;font-weight:600;font-size:15px;margin-right:8px}
+.nuancier{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.nuancier div{padding:10px 8px 12px;font:12px/1.3 ui-monospace,monospace;min-height:72px}
+.corps{background:#fff;padding:18px 22px 22px;font-size:14px;color:#222}
+.corps h3{font:700 13px/1.3 system-ui,sans-serif;margin:14px 0 4px;color:#555}
+.corps p,.corps li{margin:2px 0}
+.corps ol{padding-left:18px;margin:4px 0}
+.moment{background:#F6F4EF;border-left:4px solid currentColor;padding:10px 12px;margin-top:6px;border-radius:4px}
+.reco{display:inline-block;background:#1d1d1f;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;margin-left:6px;vertical-align:middle}
+/* A */
+.a .haut{background:#EEF2F4;color:#12304D;position:relative}
+.a .specimen{font:600 clamp(30px,3.4vw,44px)/1.02 'Zilla Slab',serif;text-transform:uppercase;letter-spacing:-.01em}
+.a .texte{font-family:'Onest',sans-serif}
+.a .cote{height:22px;position:relative;margin:4px 0 14px;border-top:1.5px solid #C8382B;width:88%}
+.a .cote::before,.a .cote::after{content:"";position:absolute;top:-8px;width:1.5px;height:15px;background:#C8382B}
+.a .cote::after{right:0}
+.a .cote span{position:absolute;left:50%;top:-24px;transform:translateX(-50%);font:600 12px 'Onest';color:#C8382B;background:#EEF2F4;padding:0 6px}
+.a .b1{background:#C8382B;color:#fff;font-family:'Onest'}
+.a .b2{border:1.5px solid #12304D;color:#12304D;font-family:'Onest'}
+.a .moment{color:#C8382B}
+/* B */
+.b .haut{background:#16191C;color:#ECE8E1;background-image:radial-gradient(circle at 78% 20%,rgba(232,163,61,.28),transparent 46%)}
+.b .specimen{font:500 clamp(32px,3.5vw,46px)/1.04 'Brygada 1918',serif}
+.b .specimen em{font-style:italic;color:#E8A33D}
+.b .texte{font-family:'Work Sans',sans-serif;color:#D7D2C9}
+.b .b1{background:#E8A33D;color:#16191C;font-family:'Work Sans'}
+.b .b2{border:1.5px solid #ECE8E1;color:#ECE8E1;font-family:'Work Sans'}
+.b .moment{color:#B7791F}
+/* C */
+.c .haut{background:#E4ECE7;color:#173B30}
+.c .specimen{font:800 clamp(30px,3.4vw,44px)/1.02 'Host Grotesk',sans-serif;letter-spacing:-.02em}
+.c .texte{font-family:'IBM Plex Sans',sans-serif}
+.c .b1{background:#F2C14E;color:#173B30;font-family:'IBM Plex Sans'}
+.c .b2{background:#173B30;color:#fff;font-family:'IBM Plex Sans'}
+.c .moment{color:#1F6B52}
+.reglage{display:flex;align-items:center;gap:10px;margin:0 0 16px;font:500 14px 'IBM Plex Sans'}
+.reglage i{flex:1;height:6px;border-radius:9px;background:linear-gradient(90deg,#173B30 45%,#c9d8cf 45%);position:relative}
+.reglage i::after{content:"";position:absolute;left:45%;top:50%;width:18px;height:18px;border-radius:50%;background:#F2C14E;border:2px solid #173B30;transform:translate(-50%,-50%)}
+</style>
+</head>
+<body>
+<header class="tete">
+<h1>Labo Perspectives · trois directions</h1>
+<p>Agenceur de laboratoires dentaires à Esbly (77), 40 ans d'expérience : étude, plan 3D avec rendu, plan 2D et devis, fabrication, installation. Partenaires Dental Art, Rossi Caws, Zubler, Dauphin ; cinq réalisations ; contrats de maintenance.</p>
+<div class="polices"><b>Polices des dix dernières maquettes :</b> e-mmo (Gloock et Schibsted Grotesk) · platinum-paris (Gilda Display et Mulish) · 311films (Antonio et Schibsted Grotesk) · miroukou (Sorts Mill Goudy et Nunito Sans) · hypnose-paris-20 (Noto Serif Display et Albert Sans) · bernardlebel (Anybody et Manrope) · lacorrection (Literata et Public Sans) · therapeutedelacom (Parkinsans et DM Sans) · ac-toiture (Archivo Expanded et Hanken Grotesk) · artisan-sandero-brosse (Besley et Public Sans). Les trois directions en sont libres.</div>
+</header>
+
+<main class="dirs">
+
+<section class="dir a">
+ <div class="haut">
+  <div class="etiq">A · Le trait <span class="reco">Recommandée</span> · contre-pied</div>
+  <div class="specimen">Votre labo, vu avant d'être construit</div>
+  <div class="cote"><span>4 temps · 40 ans</span></div>
+  <p class="texte">Plan 3D avec rendu, validation, plan 2D avec devis, puis fabrication et pose. Mobilier, éclairage et aspirations de fabricants spécialisés.</p>
+  <span class="btn b1">Demander une étude</span><span class="btn b2">Nos réalisations</span>
+ </div>
+ <div class="nuancier">
+  <div style="background:#EEF2F4;color:#12304D">calque<br>#EEF2F4<br>fond dominant</div>
+  <div style="background:#12304D;color:#fff">bleu de plan<br>#12304D<br>texte 12:1</div>
+  <div style="background:#C8382B;color:#fff">rouge de cote<br>#C8382B<br>bouton 5,2:1</div>
+  <div style="background:#fff;color:#12304D">blanc<br>#FFFFFF<br>cartes</div>
+ </div>
+ <div class="corps">
+  <h3>Ambiance</h3><p>Bureau d'études : calque bleuté, encre bleu de plan, lignes de cote rouges. Net, précis, technique : le métier du client, c'est voir le labo avant de le fabriquer.</p>
+  <h3>Typographies et titres</h3><p>Zilla Slab 600 en capitales serrées (titres) · Onest (texte). Titres unis en capitales.</p>
+  <h3>Plan de l'accueil (8 à 12 écrans)</h3>
+  <ol><li>Ouverture : vraie photo d'un labo réalisé, une ligne de cote se dessine, titre et « 40 ans ».</li><li><b>Le moment</b> (remplace le bloc Méthode).</li><li>Réalisations : 5 laboratoires en grandes cartes photo.</li><li>Fabricants : établis, aspiration, sièges, chacun avec son année.</li><li>Missions et maintenance, bande bleu de plan.</li><li>Grand appel : demander une étude, téléphone.</li></ol>
+  <h3>Le moment · « Du trait au laboratoire »</h3>
+  <div class="moment"><span style="color:#222">Le visiteur fait avancer un projet en défilant : le plan d'une pièce vide se trace, s'élève en 3D et se meuble (établis, aspiration centralisée, éclairage, sièges), puis laisse place à la photo d'un laboratoire réalisé. Il comprend les quatre temps de la méthode (plan 3D avec rendu, validation, plan 2D avec devis, fabrication) et ce qu'apporte chaque fabricant. Il peut ensuite demander l'étude de son laboratoire.</span></div>
+  <p style="margin-top:8px"><b>Famille</b> le trajet (du projet, le cartouche du plan compte les planches PL 01 à 04) · <b>forme</b> scène au défilement · <b>place</b> 2e section · <b>téléphone</b> même scène plein écran, dessin en haut, étape dessous.</p>
+  <h3>Animations</h3><p>Lignes de cote qui se tracent, voile en forme de feuille de plan, photos qui se dévoilent en rideau, petites animations du métier : siège qui pivote, flux d'air de l'aspiration, cotes qui comptent.</p>
+  <h3>Favorite la plus proche par le niveau</h3><p>Château Haut-Piquat (coupe au défilement), Agence AE (maison qui se construit).</p>
+ </div>
+</section>
+
+<section class="dir b">
+ <div class="haut">
+  <div class="etiq">B · La lumière d'établi · moment à la main</div>
+  <div class="specimen">Le labo dentaire, <em>sur mesure</em></div>
+  <p class="texte">Quarante ans d'aménagement de laboratoires de prothèse : mobilier, éclairage, aspirations, sièges. Un spécialiste se déplace pour votre création ou votre rénovation.</p>
+  <span class="btn b1">Demander une étude</span><span class="btn b2">Nos réalisations</span>
+ </div>
+ <div class="nuancier">
+  <div style="background:#16191C;color:#ECE8E1">graphite<br>#16191C<br>fond dominant</div>
+  <div style="background:#F3F1EC;color:#16191C">céramique<br>#F3F1EC<br>sections utiles</div>
+  <div style="background:#E8A33D;color:#16191C">ambre de lampe<br>#E8A33D<br>bouton 8,2:1</div>
+  <div style="background:#ECE8E1;color:#16191C">texte clair<br>#ECE8E1<br>14,5:1</div>
+ </div>
+ <div class="corps">
+  <h3>Ambiance</h3><p>L'établi du prothésiste sous sa lampe : graphite, blanc céramique, lumière ambrée. Plus chaleureux, plus artisan. Réalisations et contact en fond clair.</p>
+  <h3>Typographies et titres</h3><p>Brygada 1918 (titres) · Work Sans (texte). Romain et italique mêlés sur l'ouverture et deux titres au plus.</p>
+  <h3>Plan de l'accueil (8 à 10 écrans)</h3>
+  <ol><li><b>Ouverture et moment</b> en même temps (remplace le bloc Maintenance).</li><li>Clé en main : les 4 temps de la méthode en rangée.</li><li>Réalisations en fond céramique.</li><li>Fabricants.</li><li>Missions.</li><li>Grand appel.</li></ol>
+  <h3>Le moment · « La poussière aspirée »</h3>
+  <div class="moment"><span style="color:#222">Le visiteur passe la pièce à main sur un modèle en plâtre : la poussière s'envole sous son doigt, et l'aspiration de l'établi l'avale ; coupée, elle laisse la poussière envahir l'écran. Il comprend pourquoi une aspiration se dimensionne au nombre d'établis et d'appareils qui font de la poussière, et ce que contrôle un contrat de maintenance (risques pour la santé, pannes). Il peut ensuite demander une étude ou un contrat.</span></div>
+  <p style="margin-top:8px"><b>Famille</b> la matière vivante · <b>forme</b> à la main, sur place (une petite bouffée toute seule pour inviter, arrêtée au premier geste) · <b>place</b> l'ouverture même · <b>téléphone</b> le doigt fait la poussière, bouton aspiration.</p>
+  <h3>Animations</h3><p>Particules en canvas, lumière de lampe qui suit la main, méthode qui s'allume étape par étape, photos qui sortent de l'ombre.</p>
+  <h3>Favorite la plus proche par le niveau</h3><p>Pierre Becq (lumière sur la boiserie), Ice Attitude (feu qu'on attise).</p>
+ </div>
+</section>
+
+<section class="dir c">
+ <div class="haut">
+  <div class="etiq">C · Le labo sur mesure · outil à la main</div>
+  <div class="specimen">Composez votre laboratoire</div>
+  <div class="reglage">6 postes <i></i> 12</div>
+  <p class="texte">Réglez le nombre de postes, ajoutez l'aspiration, l'éclairage, les sièges : l'esquisse de votre labo se compose, et votre demande d'étude part déjà remplie.</p>
+  <span class="btn b1">Envoyer mon esquisse</span><span class="btn b2">Nos réalisations</span>
+ </div>
+ <div class="nuancier">
+  <div style="background:#E4ECE7;color:#173B30">vert d'eau<br>#E4ECE7<br>fond dominant</div>
+  <div style="background:#173B30;color:#fff">vert sapin<br>#173B30<br>texte 10:1</div>
+  <div style="background:#F2C14E;color:#173B30">jaune plâtre<br>#F2C14E<br>bouton 7,3:1</div>
+  <div style="background:#fff;color:#173B30">blanc<br>#FFFFFF<br>cartes</div>
+ </div>
+ <div class="corps">
+  <h3>Ambiance</h3><p>Clair et frais, vert d'eau clinique et vert sapin, l'outil au cœur de l'accueil. Le plus utile des trois.</p>
+  <h3>Typographies et titres</h3><p>Host Grotesk 800 (titres unis) · IBM Plex Sans (texte).</p>
+  <h3>Plan de l'accueil (8 à 10 écrans)</h3>
+  <ol><li>Ouverture : photo d'un labo réalisé, titre, 40 ans.</li><li>Réalisations en rangée.</li><li><b>Le moment</b> (remplace le bloc Missions).</li><li>Méthode en 4 temps.</li><li>Fabricants et maintenance.</li><li>Grand appel.</li></ol>
+  <h3>Le moment · « Le labo sur mesure »</h3>
+  <div class="moment"><span style="color:#222">Le visiteur règle son nombre de postes de travail et ajoute ce dont il a besoin (aspiration centralisée, éclairage, sièges) : l'esquisse de son laboratoire se compose en perspective, l'aspiration relie chaque établi. Il comprend ce qu'étudie Labo Perspectives avant tout devis : ergonomie, besoins à moyen et long terme, aspiration au nombre d'établis. Il peut ensuite envoyer cette esquisse avec sa demande d'étude, déjà remplie.</span></div>
+  <p style="margin-top:8px"><b>Famille</b> l'outil utile · <b>forme</b> à la main, sur place · <b>place</b> 3e section · <b>téléphone</b> esquisse plein écran, réglages dessous. Esquisse marquée « illustrative ».</p>
+  <h3>Animations</h3><p>Établis qui se posent un à un, tuyaux d'aspiration qui se tracent, compteurs, cartes qui s'inclinent.</p>
+  <h3>Favorite la plus proche par le niveau</h3><p>Fit-Tri (curseur du volume), Dépannage 60 (estimation, prix visibles).</p>
+ </div>
+</section>
+
+</main>
+</body>
+</html>

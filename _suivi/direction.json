@@ -1,0 +1,16 @@
+{
+  "client": "Labo Perspectives",
+  "nom": "A · Le trait",
+  "ambiance": "precise technical drafting office, calm and exact",
+  "palette": "pale blue-grey tracing paper, deep blueprint blue, a single touch of drafting red",
+  "lumiere": "soft even daylight from a large window",
+  "matieres": "tracing paper, brushed stainless steel, white laminate, pale beech wood",
+  "saison": "a clear winter morning",
+  "lieu": "a bright design studio",
+  "sujet": "dental laboratory furniture design",
+  "lieux_reels": ["Esbly"],
+  "lieu_du_client": [],
+  "polices": {"titres": "Zilla Slab", "texte": "Onest"},
+  "titres": "capitales",
+  "fond": "#EEF2F4", "second_fond": "#12304D", "accent": "#C8382B"
+}

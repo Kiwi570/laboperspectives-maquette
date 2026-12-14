@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Labo Perspectives",
+  "description": "Conception, aménagement et installation de mobilier pour laboratoires, principalement de prothèse dentaire.",
+  "address": { "@type": "PostalAddress", "streetAddress": "58, rue Gambetta", "postalCode": "77450", "addressLocality": "Esbly", "addressCountry": "FR" },
+  "telephone": "+33160042263",
+  "email": "psevin@laboperspectives.fr",
+  "url": "https://www.laboperspectives.fr"
+}

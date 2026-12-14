@@ -1,0 +1,15 @@
+{
+  "nom": "Labo Perspectives",
+  "adresse": "https://laboperspectives-maquette.vercel.app",
+  "siteActuel": "www.laboperspectives.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "savoir-faire", "realisations", "partenaires", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "etude" },
+  "couleurs": { "fond": "#EEF2F4", "texte": "#12304D", "voile": "#12304D", "theme": "#EEF2F4", "ouverture": "#EEF2F4", "menu": "#12304D" },
+  "formeVoile": "rideau",
+  "contact": { "telephone": "01 60 04 22 63", "telephoneLien": "+33160042263", "portable": "06 13 24 51 87", "portableLien": "+33613245187", "email": "psevin@laboperspectives.fr", "adresse": "58, rue Gambetta, 77450 Esbly" },
+  "polices": ["/assets/fonts/zilla-slab-latin-600-normal.woff2", "/assets/fonts/onest-latin-400-normal.woff2"],
+  "imagePartage": "labo-ouverture-1280.webp",
+  "curseur": false
+}

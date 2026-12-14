@@ -1,0 +1,278 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Demander une étude",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "coordonnees": "Coordonnées",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de travail : les informations marquées « à compléter » seront fournies par Labo Perspectives.",
+    "mentions": "Mentions légales · à compléter",
+    "confidentialite": "Politique de confidentialité · à compléter",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Laboratoires dentaires · 40 ans",
+    "portable": "Portable"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Labo Perspectives : aménagement de laboratoires dentaires clé en main",
+      "description": "Conception, aménagement et installation de laboratoires de prothèse dentaire depuis 40 ans : étude, plan 3D avec rendu, plan 2D et devis, fabrication et suivi de chantier. Esbly (77).",
+      "nav": "Accueil",
+      "partageAlt": "Labo Perspectives : un laboratoire de prothèse dentaire aménagé",
+      "accroche": "Votre labo, vu avant d'être construit"
+    },
+    "savoir-faire": {
+      "titre": "Savoir-faire : étude, plan 3D, devis et maintenance · Labo Perspectives",
+      "description": "40 ans d'aménagement de laboratoires : étude préalable, plan 3D avec rendu, plan 2D et devis, fabrication, suivi de chantier et contrats de maintenance.",
+      "nav": "Savoir-faire",
+      "partageAlt": "Le savoir-faire de Labo Perspectives",
+      "accroche": "Voir le labo avant de le fabriquer"
+    },
+    "realisations": {
+      "titre": "Réalisations : cinq laboratoires de prothèse · Labo Perspectives",
+      "description": "Laboratoires LG Caraïbes, Grall, Beaupère, Iclinic et Denil : les références de Labo Perspectives en photos.",
+      "nav": "Réalisations",
+      "partageAlt": "Réalisations de Labo Perspectives",
+      "accroche": "Cinq laboratoires"
+    },
+    "partenaires": {
+      "titre": "Partenaires : Dental Art, Rossi Caws, Zubler, Dauphin · Labo Perspectives",
+      "description": "Mobilier, aspirations centralisées et sièges de fabricants spécialisés, choisis pour chaque laboratoire.",
+      "nav": "Partenaires",
+      "partageAlt": "Les fabricants partenaires de Labo Perspectives",
+      "accroche": "Des fabricants spécialisés"
+    },
+    "contact": {
+      "titre": "Contact et demande d'étude · Labo Perspectives, Esbly",
+      "description": "58, rue Gambetta, 77450 Esbly. 01 60 04 22 63. Décrivez votre projet de laboratoire : création, rénovation ou maintenance.",
+      "nav": "Contact",
+      "partageAlt": "Contacter Labo Perspectives",
+      "accroche": "Demander une étude"
+    },
+    "404": {
+      "titre": "Page introuvable · Labo Perspectives",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Aménagement de laboratoires dentaires",
+      "titre1": "Votre labo,",
+      "titre2": "vu avant",
+      "titre3": "d'être construit",
+      "texte": "Conception et aménagement clé en main : étude, plan 3D avec rendu, plan 2D et devis, fabrication et suivi de chantier.",
+      "action": "Demander une étude",
+      "action2": "Voir les réalisations",
+      "info": "40 ans d'expérience dans le dentaire",
+      "lieu": "Esbly · Seine-et-Marne",
+      "alt": "Laboratoire de prothèse dentaire aménagé : établis alignés sous leurs lampes",
+      "cote": "du plan à la pose"
+    },
+    "moment": {
+      "surtitre": "La méthode, planche par planche",
+      "titre": "Du trait au laboratoire",
+      "consigne": "Faites défiler : votre projet passe par quatre planches.",
+      "projet": "Projet : votre laboratoire",
+      "planche": "Planche",
+      "e1titre": "L'étude",
+      "e1texte": "Un spécialiste se déplace et relève votre pièce. L'étude tient compte de l'ergonomie, de vos souhaits et de vos besoins à moyen et long terme.",
+      "e2titre": "Le plan 3D avec rendu",
+      "e2texte": "La pièce se meuble. Une projection réaliste pour vérifier que tout correspond à vos attentes.",
+      "l1": "Établis et mobilier · Dental Art, Rossi Caws",
+      "l2": "Aspiration centralisée · Zubler",
+      "l3": "Éclairage",
+      "l4": "Sièges · Dauphin",
+      "e3titre": "Le plan 2D et le devis",
+      "e3texte": "Vous recevez le plan 2D avec le devis. Rien n'est fabriqué avant votre validation.",
+      "devis": "Devis",
+      "devisLignes": "Plan 2D|Mobilier et établis|Aspiration|Éclairage|Sièges|Pose",
+      "devisTampon": "À valider",
+      "e4titre": "Fabrication et pose",
+      "e4texte": "Une fois le projet validé, la fabrication démarre. Labo Perspectives suit le chantier jusqu'à l'installation.",
+      "photoAlt": "Laboratoire de prothèse dentaire réalisé, établis et lampes en place",
+      "photoLegende": "Un laboratoire réalisé",
+      "action": "Demander l'étude de mon laboratoire",
+      "dessinAlt": "Dessin du laboratoire qui se construit : pièce, établis, aspiration, lampes et sièges"
+    },
+    "realisations": {
+      "titre": "Quelques références",
+      "texte": "Cinq laboratoires de prothèse dentaire aménagés, en photos.",
+      "lien": "Toutes les réalisations",
+      "credit": "Réalisé par Italia Dental"
+    },
+    "fabricants": {
+      "titre": "Des fabricants spécialisés",
+      "texte": "Labo Perspectives travaille avec des fabricants spécialisés par discipline : un large choix de modèles, à des prix avantageux.",
+      "lien": "Les partenaires"
+    },
+    "missions": {
+      "titre": "Nos missions",
+      "lien": "Le savoir-faire",
+      "maintenanceTitre": "Contrats de maintenance",
+      "maintenanceTexte": "Plusieurs contrats, selon le nombre d'appareils de votre laboratoire."
+    },
+    "appel": {
+      "titre": "Parlons de votre laboratoire",
+      "texte": "Création ou rénovation : un spécialiste se déplace pour étudier votre projet.",
+      "action": "Demander une étude"
+    }
+  },
+  "savoir": {
+    "tete": {
+      "surtitre": "Savoir-faire",
+      "titre": "Voir le labo avant de le fabriquer",
+      "texte": "Labo Perspectives conçoit, aménage et installe des laboratoires de prothèse dentaire, et aussi des laboratoires d'audioprothèse, de biologie et des laboratoires industriels.",
+      "chiffre": "40",
+      "chiffreUnite": "ans",
+      "chiffreTexte": "d'expérience, principalement dans le dentaire",
+      "action": "Demander une étude",
+      "alt": "Main qui trace une ligne au tire-ligne sur un calque"
+    },
+    "societe": {
+      "titre": "Un interlocuteur, du relevé à la pose",
+      "p1": "Pour une création ou une rénovation, un spécialiste se déplace dans votre laboratoire. Il étudie vos besoins, dessine les plans et suit le chantier.",
+      "p2": "Mobilier, éclairage et aspirations viennent de fabricants spécialisés par discipline, à des prix avantageux.",
+      "alt": "Mains d'un prothésiste dentaire qui monte la céramique au pinceau sous la lampe"
+    },
+    "methode": {
+      "titre": "Quatre temps, une validation",
+      "texte": "Rien n'est fabriqué avant que vous ayez vu et validé votre laboratoire.",
+      "e1": "Plan 3D avec rendu",
+      "e1t": "Une projection réaliste de votre laboratoire pour concrétiser vos idées, vos envies et vos besoins.",
+      "e2": "Validation",
+      "e2t": "Vous vérifiez sur le rendu que le projet correspond à vos attentes.",
+      "e3": "Plan 2D et devis",
+      "e3t": "Vous recevez le plan 2D avec le devis.",
+      "e4": "Fabrication",
+      "e4t": "Une fois le projet validé, la fabrication démarre ; le chantier est suivi jusqu'à la pose.",
+      "rendusTitre": "Des rendus 3D réalisés pour nos clients",
+      "renduAlt": "Rendu 3D d'un projet de laboratoire"
+    },
+    "missions": {
+      "titre": "Nos missions",
+      "m1": "Conception et aménagement de votre laboratoire.",
+      "m2": "Travail avec vos revendeurs habituels et vos cabinets d'architectes, si vous le souhaitez.",
+      "m3": "Détermination de vos besoins à moyen et long terme.",
+      "m4": "Estimation du budget.",
+      "m5": "Cahier des charges pour la maintenance du matériel, en vue d'une éventuelle mise aux normes ISO 9000."
+    },
+    "maintenance": {
+      "titre": "Contrats de maintenance",
+      "texte": "Labo Perspectives propose plusieurs contrats de maintenance, selon le nombre d'appareils de votre laboratoire.",
+      "comprend": "Ce que le contrat comprend",
+      "c1": "La prévention des risques liés à la santé.",
+      "c2": "Le constat des éventuelles pannes ou défauts de fonctionnement.",
+      "action": "Demander un contrat",
+      "alt": "Fine poussière blanche suspendue dans un rayon de lumière"
+    },
+    "appel": {
+      "titre": "Un projet de laboratoire ?",
+      "action": "Demander une étude"
+    }
+  },
+  "realisations": {
+    "tete": {
+      "surtitre": "Réalisations",
+      "chiffre": "5",
+      "titre": "laboratoires de prothèse dentaire",
+      "texte": "Quelques-unes de nos références, en photos. Touchez une photo pour l'agrandir.",
+      "action": "Demander une étude"
+    },
+    "credit": "Réalisé par Italia Dental",
+    "photos": "photos",
+    "ouvrir": "Agrandir la photo",
+    "visionneuse": "Visionneuse",
+    "precedente": "Photo précédente",
+    "suivante": "Photo suivante",
+    "appel": {
+      "titre": "Votre laboratoire, le prochain sur cette page ?",
+      "texte": "Création ou rénovation : l'étude commence par un déplacement chez vous.",
+      "action": "Demander une étude"
+    }
+  },
+  "partenaires": {
+    "tete": {
+      "surtitre": "Partenaires",
+      "titre": "Des fabricants spécialisés",
+      "texte": "Pour proposer du mobilier et du matériel de la meilleure qualité possible, Labo Perspectives travaille avec des fabricants spécialisés par discipline.",
+      "action": "Demander une étude",
+      "info": "Mobilier · aspirations · sièges",
+      "alt": "Échantillons de matériaux de mobilier : inox brossé, stratifié blanc, placage de hêtre, poignée chromée"
+    },
+    "frise": "Depuis",
+    "aujourdhui": "Aujourd'hui",
+    "rappel": {
+      "titre": "Un large choix de modèles",
+      "texte": "Mobilier, éclairage et aspirations à des prix avantageux, choisis avec vous pendant l'étude.",
+      "action": "Demander une étude"
+    }
+  },
+  "contact": {
+    "tete": {
+      "surtitre": "Contact",
+      "titre": "Parlons de votre laboratoire",
+      "texte": "Création, rénovation ou maintenance : décrivez votre projet, ou appelez-nous.",
+      "action": "Appeler le 01 60 04 22 63",
+      "carteAlt": "Carte : Esbly, en Seine-et-Marne, à l'est de Paris",
+      "carteParis": "Paris",
+      "carteEsbly": "Esbly"
+    },
+    "telephone": "Téléphone",
+    "portable": "Portable",
+    "email": "E-mail",
+    "adresse": "Adresse",
+    "form": {
+      "titre": "Demande d'étude",
+      "deroule": "Trois étapes : votre projet, votre laboratoire, vos coordonnées.",
+      "etape": "Étape",
+      "sur": "sur",
+      "e1": "Votre projet",
+      "e2": "Votre laboratoire",
+      "e3": "Vos coordonnées",
+      "projet": "Type de projet",
+      "pCreation": "Création",
+      "pRenovation": "Rénovation",
+      "pMaintenance": "Contrat de maintenance",
+      "pAutre": "Autre demande",
+      "type": "Type de laboratoire",
+      "tDentaire": "Prothèse dentaire",
+      "tAudio": "Audioprothèse",
+      "tBiologie": "Biologie",
+      "tIndustriel": "Industriel",
+      "postes": "Nombre de postes de travail (environ)",
+      "besoins": "Ce dont vous avez besoin",
+      "bMobilier": "Mobilier et établis",
+      "bAspiration": "Aspiration centralisée",
+      "bEclairage": "Éclairage",
+      "bSieges": "Sièges",
+      "ville": "Ville du laboratoire",
+      "nom": "Nom",
+      "societe": "Laboratoire ou société",
+      "tel": "Téléphone",
+      "emailChamp": "E-mail",
+      "message": "Votre message",
+      "suivant": "Continuer",
+      "precedent": "Retour",
+      "envoyer": "Envoyer la demande",
+      "recap": "Votre demande",
+      "recapVide": "À remplir",
+      "donnees": "Vos données servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.",
+      "simule": "Maquette : rien n'a été envoyé. Sur le site final, votre demande partira vers Labo Perspectives."
+    }
+  },
+  "introuvable": {
+    "titre": "Cette pièce n'est pas sur le plan",
+    "texte": "La page demandée n'existe pas ou plus. Le reste du laboratoire vous attend.",
+    "retour": "Retour à l'accueil",
+    "alt": "Un rouleau de calque posé seul sur un établi blanc vide"
+  }
+}

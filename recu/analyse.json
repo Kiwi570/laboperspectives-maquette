@@ -1,0 +1,2653 @@
+{
+  "dossier": "/Users/paul/Downloads/laboperspectives-recu",
+  "date": "2026-12-14T18:28:55.639Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 909,
+      "hauteur": 583,
+      "ratio": "1.56",
+      "ratio_valeur": 1.559,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 41743,
+      "transparence": true,
+      "sujet": {
+        "x": 7.9,
+        "y": 1.6,
+        "l": 71.6,
+        "h": 98.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        40,
+        41
+      ],
+      "cadrage_css": "40% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "droite",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        }
+      ],
+      "qualite": {
+        "nettete": 39,
+        "bruit": 0.16,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "74b76bc7e76b3538",
+      "drapeaux": [
+        "logo"
+      ]
+    },
+    {
+      "fichier": "laboratoire-beaupere.jpg",
+      "nom": "laboratoire-beaupere",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 426740,
+      "transparence": false,
+      "sujet": {
+        "x": 13.2,
+        "y": 27.9,
+        "l": 57.4,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        45
+      ],
+      "cadrage_css": "44% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 34.5,
+        "bruit": 0.8,
+        "compression": 1.33,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f86968f8664e9c28",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "accueil-laboperspectives.jpg",
+      "nom": "accueil-laboperspectives",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 382418,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 7.4,
+        "l": 29.4,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        27
+      ],
+      "cadrage_css": "53% 27%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 28.3,
+        "bruit": 0.63,
+        "compression": 1.46,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f030f052429ccded",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "laboratoire-grall-laboperspectives.jpg",
+      "nom": "laboratoire-grall-laboperspectives",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 357533,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 23.5,
+        "l": 44.1,
+        "h": 32.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        39
+      ],
+      "cadrage_css": "48% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 45.1,
+        "bruit": 0.81,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e2e8bbb298d83638",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "accueil-laboperspectives-2.jpg",
+      "nom": "accueil-laboperspectives-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1210,
+      "ratio": "1.65",
+      "ratio_valeur": 1.653,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 329577,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 30.9,
+        "l": 55.9,
+        "h": 33.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        47
+      ],
+      "cadrage_css": "54% 47%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 49.8,
+        "bruit": 0.51,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c6ce46c6d7d7d7d7",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "accueil-laboperspectives-3.jpg",
+      "nom": "accueil-laboperspectives-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1100,
+      "ratio": "16:9",
+      "ratio_valeur": 1.818,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 351232,
+      "transparence": false,
+      "sujet": {
+        "x": 14.7,
+        "y": 32.4,
+        "l": 60.3,
+        "h": 32.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        48
+      ],
+      "cadrage_css": "45% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 46,
+        "bruit": 0.74,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "701915255e5cdc5c",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "laboratoire-lg-caraibes-laboperspectives.jpg",
+      "nom": "laboratoire-lg-caraibes-laboperspectives",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 275692,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 15.1,
+        "l": 36.1,
+        "h": 23.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        32
+      ],
+      "cadrage_css": "56% 32%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.73,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.21
+        }
+      ],
+      "qualite": {
+        "nettete": 26.2,
+        "bruit": 0.47,
+        "compression": 1.38,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "1c06074bcb312400",
+      "drapeaux": [
+        "autre",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "rossi-caws-laboperspectives.png",
+      "nom": "rossi-caws-laboperspectives",
+      "drapeau": "autre",
+      "largeur": 876,
+      "hauteur": 573,
+      "ratio": "3:2",
+      "ratio_valeur": 1.529,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 510413,
+      "transparence": true,
+      "sujet": {
+        "x": 1.2,
+        "y": 20.3,
+        "l": 96.2,
+        "h": 62.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        51
+      ],
+      "cadrage_css": "49% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 18.6,
+        "bruit": 0.39,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "876 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "204d8d11737e46c4",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "accueil-laboperspectives-4.png",
+      "nom": "accueil-laboperspectives-4",
+      "drapeau": "autre",
+      "largeur": 836,
+      "hauteur": 390,
+      "ratio": "2.14",
+      "ratio_valeur": 2.144,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 379371,
+      "transparence": true,
+      "sujet": {
+        "x": 20.1,
+        "y": 10.2,
+        "l": 77.4,
+        "h": 61,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        34
+      ],
+      "cadrage_css": "58% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.55,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 28,
+        "bruit": 0.44,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "836 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "25e5e9e9e9e1e1e0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "contact.jpg",
+      "nom": "contact",
+      "drapeau": "autre",
+      "largeur": 574,
+      "hauteur": 380,
+      "ratio": "3:2",
+      "ratio_valeur": 1.511,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 16158,
+      "transparence": false,
+      "sujet": {
+        "x": 5.9,
+        "y": 32.9,
+        "l": 57.7,
+        "h": 36.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        49
+      ],
+      "cadrage_css": "39% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 25.9,
+        "bruit": 0.3,
+        "compression": 1.44,
+        "faible": true,
+        "raisons": [
+          "574 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "824996b2b2b292a2",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut/bas"
+      ]
+    },
+    {
+      "fichier": "services-laboperspectives.jpg",
+      "nom": "services-laboperspectives",
+      "drapeau": "autre",
+      "largeur": 1541,
+      "hauteur": 1233,
+      "ratio": "5:4",
+      "ratio_valeur": 1.25,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 139275,
+      "transparence": false,
+      "sujet": {
+        "x": 20.6,
+        "y": 32.4,
+        "l": 54.4,
+        "h": 47.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        52
+      ],
+      "cadrage_css": "45% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        }
+      ],
+      "qualite": {
+        "nettete": 43.5,
+        "bruit": 0.21,
+        "compression": 0.89,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Cahier des charges · CRM",
+        "blocs": 2,
+        "surface": 6.4,
+        "details": [
+          {
+            "texte": "Cahier des charges",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CRM",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "54d3535153535353",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "laboratoire-denil.jpg",
+      "nom": "laboratoire-denil",
+      "drapeau": "autre",
+      "largeur": 1813,
+      "hauteur": 2000,
+      "ratio": "0.91",
+      "ratio_valeur": 0.907,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 461813,
+      "transparence": false,
+      "sujet": {
+        "x": 14.7,
+        "y": 26.5,
+        "l": 64.7,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        38
+      ],
+      "cadrage_css": "48% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 31.6,
+        "bruit": 0.46,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c10383cc983c1c18",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "laboratoire-denil-2.jpg",
+      "nom": "laboratoire-denil-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1201,
+      "ratio": "1.67",
+      "ratio_valeur": 1.665,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 328095,
+      "transparence": false,
+      "sujet": {
+        "x": 14.7,
+        "y": 35.3,
+        "l": 70.6,
+        "h": 27.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        49
+      ],
+      "cadrage_css": "53% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        }
+      ],
+      "qualite": {
+        "nettete": 50.3,
+        "bruit": 0.57,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "96d66676d656d092",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "laboratoire-denil-3.jpg",
+      "nom": "laboratoire-denil-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1064,
+      "ratio": "1.88",
+      "ratio_valeur": 1.88,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 330805,
+      "transparence": false,
+      "sujet": {
+        "x": 20.6,
+        "y": 33.8,
+        "l": 51.5,
+        "h": 30.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        48
+      ],
+      "cadrage_css": "46% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 50.7,
+        "bruit": 0.72,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "381915345a5ccc4c",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "laboratoire-iclinic.jpg",
+      "nom": "laboratoire-iclinic",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 1125,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 248050,
+      "transparence": false,
+      "sujet": {
+        "x": 32.4,
+        "y": 30.9,
+        "l": 26.5,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        47
+      ],
+      "cadrage_css": "46% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 21.1,
+        "bruit": 0.61,
+        "compression": 0.88,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d4f0898d8dd1b928",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "laboratoire-iclinic-2.jpg",
+      "nom": "laboratoire-iclinic-2",
+      "drapeau": "autre",
+      "largeur": 1116,
+      "hauteur": 874,
+      "ratio": "5:4",
+      "ratio_valeur": 1.277,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 135199,
+      "transparence": false,
+      "sujet": {
+        "x": 13.2,
+        "y": 29.4,
+        "l": 64.7,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        42
+      ],
+      "cadrage_css": "44% 42%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 15.8,
+        "bruit": 0.5,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "689890943d6365f6",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "laboratoire-iclinic-3.jpg",
+      "nom": "laboratoire-iclinic-3",
+      "drapeau": "autre",
+      "largeur": 1134,
+      "hauteur": 850,
+      "ratio": "4:3",
+      "ratio_valeur": 1.334,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 152349,
+      "transparence": false,
+      "sujet": {
+        "x": 47.9,
+        "y": 38.5,
+        "l": 22.1,
+        "h": 22.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        47
+      ],
+      "cadrage_css": "59% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 20.7,
+        "bruit": 0.63,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "4501 · simeda",
+        "blocs": 2,
+        "surface": 0.3,
+        "details": [
+          {
+            "texte": "4501",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "simeda",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "3879b07978769e30",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "laboratoire-beaupere-2.jpg",
+      "nom": "laboratoire-beaupere-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 388272,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 38.2,
+        "l": 42.6,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        51
+      ],
+      "cadrage_css": "46% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 34,
+        "bruit": 0.75,
+        "compression": 1.28,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f7fe98a0d1b0b5e4",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "laboratoire-beaupere-3.jpg",
+      "nom": "laboratoire-beaupere-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 393994,
+      "transparence": false,
+      "sujet": {
+        "x": 30.9,
+        "y": 26.5,
+        "l": 39.7,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        39
+      ],
+      "cadrage_css": "50% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.64,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 27,
+        "bruit": 0.62,
+        "compression": 1.52,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f0b0f2d2959182e0",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "laboratoire-grall-laboperspectives-2.jpg",
+      "nom": "laboratoire-grall-laboperspectives-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 310646,
+      "transparence": false,
+      "sujet": {
+        "x": 20.6,
+        "y": 23.5,
+        "l": 52.9,
+        "h": 35.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        40
+      ],
+      "cadrage_css": "46% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 32.9,
+        "bruit": 0.61,
+        "compression": 1.34,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e2fcb9f0c8d89ad8",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "laboratoire-grall-laboperspectives-3.jpg",
+      "nom": "laboratoire-grall-laboperspectives-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 290189,
+      "transparence": false,
+      "sujet": {
+        "x": 39.7,
+        "y": 19.1,
+        "l": 32.4,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        39
+      ],
+      "cadrage_css": "57% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 29.9,
+        "bruit": 0.54,
+        "compression": 1.33,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9cccc488e0e3c3d8",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "laboratoire-lg-caraibes-laboperspectives-2.jpg",
+      "nom": "laboratoire-lg-caraibes-laboperspectives-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 293979,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 33.8,
+        "l": 47.1,
+        "h": 44.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        65,
+        57
+      ],
+      "cadrage_css": "65% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.72,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 11.8,
+        "bruit": 0.47,
+        "compression": 1.59,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "WIELAND",
+        "blocs": 1,
+        "surface": 0,
+        "details": [
+          {
+            "texte": "WIELAND",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e1e06064f29e6c49",
+      "drapeaux": [
+        "autre",
+        "compression visible",
+        "texte décoratif",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "laboratoire-lg-caraibes-laboperspectives-3.jpg",
+      "nom": "laboratoire-lg-caraibes-laboperspectives-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 323922,
+      "transparence": false,
+      "sujet": {
+        "x": 47.8,
+        "y": 49.8,
+        "l": 31.3,
+        "h": 50.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        62
+      ],
+      "cadrage_css": "58% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 30.8,
+        "bruit": 0.55,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9848323424270526",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "quelques-references.jpg",
+      "nom": "quelques-references",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1451,
+      "ratio": "1.38",
+      "ratio_valeur": 1.378,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 91061,
+      "transparence": false,
+      "sujet": {
+        "x": 23.5,
+        "y": 33.8,
+        "l": 64.7,
+        "h": 45.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        54
+      ],
+      "cadrage_css": "52% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 44.1,
+        "bruit": 0.12,
+        "compression": 1.04,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "dental/lob · denil",
+        "blocs": 2,
+        "surface": 41.2,
+        "details": [
+          {
+            "texte": "dental/lob",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "denil",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "76bb9bad959a0d2d",
+      "drapeaux": [
+        "produit",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "realisations-laboperspectives.jpg",
+      "nom": "realisations-laboperspectives",
+      "drapeau": "lieu",
+      "largeur": 1920,
+      "hauteur": 1344,
+      "ratio": "1.43",
+      "ratio_valeur": 1.429,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1435355,
+      "transparence": false,
+      "sujet": {
+        "x": 41.2,
+        "y": 36.8,
+        "l": 17.6,
+        "h": 30.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        53
+      ],
+      "cadrage_css": "50% 53%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 58.9,
+        "bruit": 0.62,
+        "compression": 1.03,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "3332544d49499234",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "quelques-references-2.jpg",
+      "nom": "quelques-references-2",
+      "drapeau": "produit",
+      "largeur": 970,
+      "hauteur": 301,
+      "ratio": "3.22",
+      "ratio_valeur": 3.223,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 32242,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 0.4,
+        "l": 80,
+        "h": 89.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        44
+      ],
+      "cadrage_css": "38% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        }
+      ],
+      "qualite": {
+        "nettete": 27.8,
+        "bruit": 0.26,
+        "compression": 1.52,
+        "faible": true,
+        "raisons": [
+          "970 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "FONDATION · FOCH",
+        "blocs": 2,
+        "surface": 32.6,
+        "details": [
+          {
+            "texte": "FONDATION",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FOCH",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "090b291969551da9",
+      "drapeaux": [
+        "produit",
+        "petite",
+        "compression visible",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "realisations-laboperspectives-2.jpg",
+      "nom": "realisations-laboperspectives-2",
+      "drapeau": "lieu",
+      "largeur": 720,
+      "hauteur": 405,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 13050,
+      "transparence": false,
+      "sujet": {
+        "x": 20.8,
+        "y": 29.8,
+        "l": 61,
+        "h": 37.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        49
+      ],
+      "cadrage_css": "52% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.99,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.97,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "clair",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.7,
+          "ton": "clair",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 26.3,
+        "bruit": 0.16,
+        "compression": 0.96,
+        "faible": true,
+        "raisons": [
+          "720 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "UNIVERSITÉ · PARIS DESCARTES · FACULTÉ DE CHIRURGIE DENTAIRE",
+        "blocs": 3,
+        "surface": 6.3,
+        "details": [
+          {
+            "texte": "UNIVERSITÉ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PARIS DESCARTES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FACULTÉ DE CHIRURGIE DENTAIRE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0014009697061004",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "texte décoratif",
+        "calme bas/haut/gauche/droite"
+      ]
+    },
+    {
+      "fichier": "rossi-caws-laboperspectives-2.png",
+      "nom": "rossi-caws-laboperspectives-2",
+      "drapeau": "autre",
+      "largeur": 890,
+      "hauteur": 445,
+      "ratio": "2:1",
+      "ratio_valeur": 2,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 431598,
+      "transparence": true,
+      "sujet": {
+        "x": 0.2,
+        "y": 14.8,
+        "l": 97.6,
+        "h": 76.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        42
+      ],
+      "cadrage_css": "51% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        }
+      ],
+      "qualite": {
+        "nettete": 30.4,
+        "bruit": 0.41,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "890 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0465696161616560",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "zubler-laboperspectives.jpg",
+      "nom": "zubler-laboperspectives",
+      "drapeau": "autre",
+      "largeur": 1726,
+      "hauteur": 483,
+      "ratio": "3.57",
+      "ratio_valeur": 3.573,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 39652,
+      "transparence": false,
+      "sujet": {
+        "x": 2.1,
+        "y": 32.5,
+        "l": 90.2,
+        "h": 62,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        58
+      ],
+      "cadrage_css": "50% 58%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "clair",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 44.5,
+        "bruit": 0.09,
+        "compression": 0.7,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "zubler",
+        "blocs": 1,
+        "surface": 70.4,
+        "details": [
+          {
+            "texte": "zubler",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "a323a3a58b8b95b5",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "dental-art-laboperspectives.jpg",
+      "nom": "dental-art-laboperspectives",
+      "drapeau": "autre",
+      "largeur": 974,
+      "hauteur": 450,
+      "ratio": "2.16",
+      "ratio_valeur": 2.164,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 232159,
+      "transparence": false,
+      "sujet": {
+        "x": 20.6,
+        "y": 33.8,
+        "l": 60.3,
+        "h": 20.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        44
+      ],
+      "cadrage_css": "48% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        }
+      ],
+      "qualite": {
+        "nettete": 40.1,
+        "bruit": 1.28,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "974 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "fringe · fringien",
+        "blocs": 2,
+        "surface": 0.4,
+        "details": [
+          {
+            "texte": "fringe",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "fringien",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c2650d8519193a72",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "dental-art-laboperspectives-2.jpg",
+      "nom": "dental-art-laboperspectives-2",
+      "drapeau": "autre",
+      "largeur": 513,
+      "hauteur": 503,
+      "ratio": "1:1",
+      "ratio_valeur": 1.02,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 42151,
+      "transparence": false,
+      "sujet": {
+        "x": 7,
+        "y": 5.6,
+        "l": 86.1,
+        "h": 53.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        33
+      ],
+      "cadrage_css": "45% 33%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 103.4,
+        "bruit": 0.78,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "513 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b09c3b1f4b6d4f4f",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "partenaires-laboperspectives.jpg",
+      "nom": "partenaires-laboperspectives",
+      "drapeau": "autre",
+      "largeur": 1000,
+      "hauteur": 667,
+      "ratio": "3:2",
+      "ratio_valeur": 1.499,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 172363,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 22.3,
+        "l": 100,
+        "h": 77.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        55
+      ],
+      "cadrage_css": "50% 55%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 11.8,
+        "bruit": 0.47,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "93dad8c4e864c4d2",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "savoir-faire.png",
+      "nom": "savoir-faire",
+      "drapeau": "autre",
+      "largeur": 806,
+      "hauteur": 584,
+      "ratio": "1.38",
+      "ratio_valeur": 1.38,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 299607,
+      "transparence": true,
+      "sujet": {
+        "x": 3.4,
+        "y": 32.9,
+        "l": 73.5,
+        "h": 40.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        48
+      ],
+      "cadrage_css": "46% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.82,
+          "ton": "clair",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 18.3,
+        "bruit": 0.41,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "806 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "911412199184f63c",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut/bas"
+      ]
+    },
+    {
+      "fichier": "savoir-faire-2.png",
+      "nom": "savoir-faire-2",
+      "drapeau": "autre",
+      "largeur": 618,
+      "hauteur": 430,
+      "ratio": "1.44",
+      "ratio_valeur": 1.437,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 34894,
+      "transparence": true,
+      "sujet": {
+        "x": 33.1,
+        "y": 2.3,
+        "l": 60.2,
+        "h": 94.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        43
+      ],
+      "cadrage_css": "53% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.79
+        }
+      ],
+      "qualite": {
+        "nettete": 272.4,
+        "bruit": 0.1,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "618 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "876 · PEL NOE TRAVAN 300 · R3L - S00, · R3L - 1000 · R4L · G2DL · D000011926 · G1L · D000011623 · DG2L · D000011699 · SGX5 · G2L · •1 D000030929 · G2DL · D00001",
+        "blocs": 43,
+        "surface": 10.4,
+        "details": [
+          {
+            "texte": "876",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PEL NOE TRAVAN 300",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R3L - S00,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R3L - 1000",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "R4L",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "G2DL",
+            "niveau": "marque"
+          },
+          {
+            "texte": "D000011926",
+            "niveau": "marque"
+          },
+          {
+            "texte": "G1L",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D000011623",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DG2L",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "D000011699",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SGX5",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "1fa6a5e0e466271e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "savoir-faire-3.png",
+      "nom": "savoir-faire-3",
+      "drapeau": "autre",
+      "largeur": 561,
+      "hauteur": 418,
+      "ratio": "4:3",
+      "ratio_valeur": 1.342,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 193615,
+      "transparence": true,
+      "sujet": {
+        "x": 10.3,
+        "y": 21.6,
+        "l": 85.3,
+        "h": 59.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        43
+      ],
+      "cadrage_css": "52% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.53
+        }
+      ],
+      "qualite": {
+        "nettete": 50.7,
+        "bruit": 0.73,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "561 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "653633234b1346a4",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "savoir-faire-4.png",
+      "nom": "savoir-faire-4",
+      "drapeau": "autre",
+      "largeur": 499,
+      "hauteur": 327,
+      "ratio": "3:2",
+      "ratio_valeur": 1.526,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 22249,
+      "transparence": true,
+      "sujet": {
+        "x": 22.8,
+        "y": 27.9,
+        "l": 64.9,
+        "h": 56.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        46
+      ],
+      "cadrage_css": "53% 46%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "clair",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "clair",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 149.7,
+        "bruit": 0.06,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "499 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "GRAF O · •- GRAFI · SC2RDN -0 · CSSCN",
+        "blocs": 4,
+        "surface": 3,
+        "details": [
+          {
+            "texte": "GRAF O",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "•- GRAFI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SC2RDN -0",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CSSCN",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1333b2330fad2dd9",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "societe-laboperspectives.jpg",
+      "nom": "societe-laboperspectives",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 534839,
+      "transparence": false,
+      "sujet": {
+        "x": 1.2,
+        "y": 32,
+        "l": 37.6,
+        "h": 62.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        29,
+        59
+      ],
+      "cadrage_css": "29% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "moyen",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 88.9,
+        "bruit": 1.03,
+        "compression": 1.05,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4ee6c4b2b2b0e060",
+      "drapeaux": [
+        "autre"
+      ]
+    }
+  ]
+}

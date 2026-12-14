@@ -1,0 +1,52 @@
+[
+ {
+  "cle": "dental-art",
+  "nom": "Dental Art",
+  "role": "Établis et mobilier",
+  "annee": "1973",
+  "court": "Mobilier pour les environnements dentaires, depuis 1973.",
+  "long": "Depuis 1973, Dental Art fabrique des meubles pour les environnements professionnels, en particulier dentaires : un design exclusif et personnalisé, des matériaux de dernière génération.",
+  "images": [
+   "dental-art-poste",
+   "dental-art-salle"
+  ],
+  "picto": "<svg viewBox='0 0 48 48'><path d='M4 18h40M8 18v24M40 18v24M8 26h14M8 34h14M22 18v24'/><path class='picto-lampe' d='M14 4h20M24 4v8M18 12h12'/></svg>",
+  "effet": ""
+ },
+ {
+  "cle": "rossi-caws",
+  "nom": "Rossi Caws",
+  "role": "Mobilier de laboratoire et de cabinet",
+  "annee": "",
+  "court": "Mobilier aux lignes contemporaines, présent dans plus de 20 pays.",
+  "long": "Présent en Italie et dans plus de 20 pays, Rossi Caws produit une gamme de solutions pour les cabinets et les laboratoires dentaires : des lignes contemporaines, soignées dans les détails et les finitions.",
+  "images": [
+   "rossi-ilot",
+   "rossi-meuble"
+  ],
+  "picto": "<svg viewBox='0 0 48 48'><rect x='6' y='10' width='36' height='32'/><path d='M6 21h36M6 31h36M20 15h8M20 26h8M20 36h8'/></svg>",
+  "effet": ""
+ },
+ {
+  "cle": "zubler",
+  "nom": "Zubler",
+  "role": "Aspiration centralisée",
+  "annee": "",
+  "court": "Aspirations dimensionnées au nombre d'établis et d'appareils.",
+  "long": "Zubler fabrique des aspirations centralisées pour laboratoires. La gamme varie selon la taille du laboratoire : la solution est dimensionnée au nombre d'établis et d'appareils générateurs de poussières.",
+  "images": [],
+  "picto": "<svg viewBox='0 0 48 48'><path d='M6 8h30v30'/><path d='M14 8v16M24 8v16'/><path class='picto-flux' d='M6 8h30v30' pathLength='1'/><rect x='28' y='38' width='16' height='6'/></svg>",
+  "effet": "flux-aspiration"
+ },
+ {
+  "cle": "dauphin",
+  "nom": "Dauphin",
+  "role": "Sièges",
+  "annee": "1969",
+  "court": "Sièges et fauteuils professionnels, depuis 1969.",
+  "long": "Depuis 1969, Dauphin conçoit des sièges et fauteuils professionnels, adaptés à tout type de laboratoire.",
+  "images": [],
+  "picto": "<svg viewBox='0 0 48 48'><g class='picto-siege'><path d='M16 6h16v14H16zM12 24h24M24 24v12M14 42l10-6 10 6'/></g></svg>",
+  "effet": "siege-pivote"
+ }
+]

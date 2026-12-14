@@ -1,0 +1,90 @@
+{
+  "client": "Labo Perspectives",
+  "activite": "services-b2b",
+  "direction": "A · Le trait",
+  "date": "2026-12-14T18:29:09.793Z",
+  "images": [
+    {
+      "nom": "grok/contact-ouverture",
+      "fichier": "contact-ouverture.jpg",
+      "page": "contact",
+      "emplacement": "Contact · ouverture, à côté des coordonnées",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "An architect's drafting table seen from above at a slight angle: a large sheet of blank pale blue-grey tracing paper with a few faint straight pencil construction lines and absolutely no writing or numbers, a triangular scale ruler, one red pencil and a mechanical pencil placed on the right third of the frame, soft daylight from a window on the left, the left half of the frame calm and empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, precise technical drafting office, calm and exact mood, palette of pale blue-grey tracing paper, deep blueprint blue, a single touch of drafting red, soft even daylight from a large window, tactile tracing paper, brushed stainless steel, white laminate, pale beech wood, set in a bright design studio on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/partenaires-ouverture",
+      "fichier": "partenaires-ouverture.jpg",
+      "page": "partenaires",
+      "emplacement": "Partenaires · ouverture plein cadre",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A neat overhead flat lay of furniture material samples on a pale blue-grey surface: a brushed stainless steel plate, a white laminate square, a pale beech wood veneer sample, a light grey solid-surface sample and one small chrome drawer handle, grouped on the right half of the frame, shadowless soft light, no logos, no labels, no writing. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, precise technical drafting office, calm and exact mood, palette of pale blue-grey tracing paper, deep blueprint blue, a single touch of drafting red, soft even daylight from a large window, tactile tracing paper, brushed stainless steel, white laminate, pale beech wood, set in a bright design studio on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/poussiere-lumiere",
+      "fichier": "poussiere-lumiere.jpg",
+      "page": "savoir-faire",
+      "emplacement": "Accueil et Savoir-faire · fond de la bande Maintenance (sombre)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Very fine white plaster dust suspended in a single diagonal beam of light crossing a deep blue-black background, a few slow drifting particles in sharp focus and many soft out of focus, the left half of the frame almost black and empty, no objects, no people, no machines. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, precise technical drafting office, calm and exact mood, palette of pale blue-grey tracing paper, deep blueprint blue, a single touch of drafting red, soft even daylight from a large window, tactile tracing paper, brushed stainless steel, white laminate, pale beech wood, set in a bright design studio on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/geste-ceramique",
+      "fichier": "geste-ceramique.jpg",
+      "page": "savoir-faire",
+      "emplacement": "Savoir-faire · « Pour qui » : le métier du prothésiste",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "Close-up of the two hands of a dental technician in a light blue work coat, applying porcelain with a very fine brush to one small white tooth crown held on a short metal stick, under a bright bench lamp, the workbench softly blurred in pale blue-grey and white, no face visible, natural hand anatomy with five fingers on each hand. Landscape composition, aspect ratio 3:2. Editorial commercial photography, calm and precise, precise technical drafting office, calm and exact mood, palette of pale blue-grey tracing paper, deep blueprint blue, a single touch of drafting red, soft even daylight from a large window, tactile tracing paper, brushed stainless steel, white laminate, pale beech wood, set in a bright design studio on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/trace-calque",
+      "fichier": "trace-calque.jpg",
+      "page": "savoir-faire",
+      "emplacement": "Savoir-faire · ouverture, sous le grand titre (si les rendus 3D du site sont trop petits)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "ouverture",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "Close-up of one hand drawing a precise straight line with a black technical pen along a steel ruler on blank pale blue-grey tracing paper, a few faint construction lines, absolutely no writing and no numbers, soft daylight, the top third of the frame calm and empty. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, precise technical drafting office, calm and exact mood, palette of pale blue-grey tracing paper, deep blueprint blue, a single touch of drafting red, soft even daylight from a large window, tactile tracing paper, brushed stainless steel, white laminate, pale beech wood, set in a bright design studio on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/404-calque",
+      "fichier": "404-calque.jpg",
+      "page": "404",
+      "emplacement": "Page 404 · en tête de page",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single roll of blank pale blue-grey tracing paper lying on an otherwise empty white workbench, half unrolled, soft side light from the right, a gentle touch of humour in the emptiness, the left half of the frame calm, no writing. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, precise technical drafting office, calm and exact mood, palette of pale blue-grey tracing paper, deep blueprint blue, a single touch of drafting red, soft even daylight from a large window, tactile tracing paper, brushed stainless steel, white laminate, pale beech wood, set in a bright design studio on a clear winter morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

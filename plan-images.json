@@ -1,0 +1,372 @@
+[
+ {
+  "source": "recu/logo-sombre.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Labo Perspectives"
+ },
+ {
+  "source": "recu/accueil-laboperspectives-2.jpg",
+  "nom": "labo-ouverture",
+  "role": "ouverture",
+  "alt": "Laboratoire Denil : établis blancs à plateau bois, lampes et sièges noirs",
+  "beaute": 4,
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "page": "accueil"
+ },
+ {
+  "source": "recu/accueil-laboperspectives-3.jpg",
+  "nom": "labo-pose",
+  "role": "section-fond",
+  "alt": "Laboratoire Denil : plateau ouvert, établis sous leurs lampes face aux fenêtres",
+  "beaute": 4,
+  "mobile": "4:5"
+ },
+ {
+  "source": "recu/laboratoire-denil-3.jpg",
+  "nom": "denil-1",
+  "role": "galerie",
+  "alt": "Laboratoire Denil : postes de travail face aux fenêtres",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-denil.jpg",
+  "nom": "denil-2",
+  "role": "galerie",
+  "alt": "Laboratoire Denil : poste de travail et sièges",
+  "beaute": 3,
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-denil-2.jpg",
+  "nom": "denil-3",
+  "role": "galerie",
+  "alt": "Laboratoire Denil : vue d'ensemble derrière la cloison vitrée",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-beaupere.jpg",
+  "nom": "beaupere-1",
+  "role": "galerie",
+  "alt": "Laboratoire Beaupère : établis en courbe sous les lampes",
+  "beaute": 4,
+  "page": "realisations",
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-beaupere-2.jpg",
+  "nom": "beaupere-2",
+  "role": "galerie",
+  "alt": "Laboratoire Beaupère : postes en enfilade",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/accueil-laboperspectives.jpg",
+  "nom": "beaupere-3",
+  "role": "galerie",
+  "alt": "Laboratoire Beaupère : la salle céramique",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-grall-laboperspectives.jpg",
+  "nom": "grall-1",
+  "role": "galerie",
+  "alt": "Laboratoire Grall : établis le long des fenêtres, lampes au-dessus",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-grall-laboperspectives-2.jpg",
+  "nom": "grall-2",
+  "role": "galerie",
+  "alt": "Laboratoire Grall : retour d'établi et étagères",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-grall-laboperspectives-3.jpg",
+  "nom": "grall-3",
+  "role": "galerie",
+  "alt": "Laboratoire Grall : postes et rangements",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-lg-caraibes-laboperspectives-3.jpg",
+  "nom": "lg-caraibes-1",
+  "role": "galerie",
+  "alt": "Laboratoire LG Caraïbes : îlot de postes et sièges gris",
+  "beaute": 4,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-lg-caraibes-laboperspectives.jpg",
+  "nom": "lg-caraibes-2",
+  "role": "galerie",
+  "alt": "Laboratoire LG Caraïbes : îlot de postes face à face",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-lg-caraibes-laboperspectives-2.jpg",
+  "nom": "lg-caraibes-3",
+  "role": "galerie",
+  "alt": "Laboratoire LG Caraïbes : poste équipé",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-iclinic.jpg",
+  "nom": "iclinic-1",
+  "role": "galerie",
+  "alt": "Laboratoire Iclinic : salle de travail en U, mobilier gris",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-iclinic-2.jpg",
+  "nom": "iclinic-2",
+  "role": "galerie",
+  "alt": "Laboratoire Iclinic : postes et sièges",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/laboratoire-iclinic-3.jpg",
+  "nom": "iclinic-3",
+  "role": "galerie",
+  "alt": "Laboratoire Iclinic : poste équipé",
+  "beaute": 3,
+  "largeurs": [
+   480,
+   960,
+   1600
+  ]
+ },
+ {
+  "source": "recu/savoir-faire.png",
+  "nom": "rendu-3d",
+  "role": "carte-service",
+  "alt": "Rendu 3D d'un projet de laboratoire : établis blancs en L",
+  "beaute": 3,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/savoir-faire-3.png",
+  "nom": "rendu-poste",
+  "role": "carte-service",
+  "alt": "Rendu 3D d'un poste de travail double avec ses lampes",
+  "beaute": 3,
+  "ratio": "4:3"
+ },
+ {
+  "source": "recu/savoir-faire-2.png",
+  "nom": "plan-2d",
+  "role": "vignette",
+  "alt": "Plan 2D d'un laboratoire avec ses meubles et leurs références",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/savoir-faire-4.png",
+  "nom": "elevation-poste",
+  "role": "vignette",
+  "alt": "Plan d'élévation d'un poste de travail double",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/rossi-caws-laboperspectives.png",
+  "nom": "rossi-ilot",
+  "role": "carte-service",
+  "alt": "Îlot de travail Rossi Caws en rendu 3D, plateaux bois",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/rossi-caws-laboperspectives-2.png",
+  "nom": "rossi-meuble",
+  "role": "carte-service",
+  "alt": "Meubles bas Rossi Caws à tiroirs, poignées orange",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/dental-art-laboperspectives-2.jpg",
+  "nom": "dental-art-poste",
+  "role": "carte-service",
+  "alt": "Poste Dental Art en inox, rampe d'aspiration perforée",
+  "beaute": 3,
+  "ratio": "1:1"
+ },
+ {
+  "source": "recu/dental-art-laboperspectives.jpg",
+  "nom": "dental-art-salle",
+  "role": "carte-service",
+  "alt": "Salle équipée en mobilier Dental Art, tiroirs de couleurs",
+  "beaute": 3,
+  "ratio": "3:2"
+ },
+ {
+  "source": "recu/zubler-laboperspectives.jpg",
+  "nom": "logo-zubler",
+  "role": "logo-client",
+  "alt": "Zubler"
+ },
+ {
+  "source": "recu/quelques-references.jpg",
+  "nom": "ref-denil",
+  "role": "logo-client",
+  "alt": "Dental lab Denil"
+ },
+ {
+  "source": "recu/quelques-references-2.jpg",
+  "nom": "ref-foch",
+  "role": "logo-client",
+  "alt": "Fondation Foch"
+ },
+ {
+  "source": "recu/realisations-laboperspectives-2.jpg",
+  "nom": "ref-paris-descartes",
+  "role": "logo-client",
+  "alt": "Université Paris Descartes, faculté de chirurgie dentaire"
+ },
+ {
+  "source": "recu/grok/contact-ouverture.jpg",
+  "nom": "grok/contact-ouverture",
+  "role": "ouverture",
+  "page": "contact",
+  "emplacement": "Contact · ouverture, à côté des coordonnées",
+  "priorite": "indispensable",
+  "mobile": "4:3",
+  "zone_texte": "gauche",
+  "alt": "Table à dessin avec un calque vierge, un réglet et un crayon rouge",
+  "consigne_scene": "An architect's drafting table seen from above at a slight angle: a large sheet of blank pale blue-grey tracing paper with a few faint straight pencil construction lines and absolutely no writing or numbers, a triangular scale ruler, one red pencil and a mechanical pencil placed on the right third of the frame, soft daylight from a window on the left, the left half of the frame calm and empty.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/partenaires-ouverture.jpg",
+  "nom": "grok/partenaires-ouverture",
+  "role": "ouverture",
+  "page": "partenaires",
+  "emplacement": "Partenaires · ouverture plein cadre",
+  "priorite": "indispensable",
+  "mobile": "4:3",
+  "zone_texte": "gauche",
+  "alt": "Échantillons de matériaux de mobilier : inox brossé, stratifié blanc, placage de hêtre, poignée chromée",
+  "consigne_scene": "A neat overhead flat lay of furniture material samples on a pale blue-grey surface: a brushed stainless steel plate, a white laminate square, a pale beech wood veneer sample, a light grey solid-surface sample and one small chrome drawer handle, grouped on the right half of the frame, shadowless soft light, no logos, no labels, no writing.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/poussiere-lumiere.jpg",
+  "nom": "grok/poussiere-lumiere",
+  "role": "section-fond",
+  "page": "savoir-faire",
+  "emplacement": "Accueil et Savoir-faire · fond de la bande Maintenance (sombre)",
+  "priorite": "indispensable",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "alt": "Fine poussière blanche suspendue dans un rayon de lumière",
+  "consigne_scene": "Very fine white plaster dust suspended in a single diagonal beam of light crossing a deep blue-black background, a few slow drifting particles in sharp focus and many soft out of focus, the left half of the frame almost black and empty, no objects, no people, no machines.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/geste-ceramique.jpg",
+  "nom": "grok/geste-ceramique",
+  "role": "carte-service",
+  "page": "savoir-faire",
+  "emplacement": "Savoir-faire · « Pour qui » : le métier du prothésiste",
+  "priorite": "conseillée",
+  "alt": "Mains d'un prothésiste dentaire qui monte la céramique au pinceau sous la lampe",
+  "consigne_scene": "Close-up of the two hands of a dental technician in a light blue work coat, applying porcelain with a very fine brush to one small white tooth crown held on a short metal stick, under a bright bench lamp, the workbench softly blurred in pale blue-grey and white, no face visible, natural hand anatomy with five fingers on each hand.",
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/trace-calque.jpg",
+  "nom": "grok/trace-calque",
+  "role": "ouverture",
+  "page": "savoir-faire",
+  "emplacement": "Savoir-faire · ouverture, sous le grand titre (si les rendus 3D du site sont trop petits)",
+  "priorite": "conseillée",
+  "mobile": "4:3",
+  "zone_texte": "haut",
+  "alt": "Main qui trace une ligne au tire-ligne sur un calque",
+  "consigne_scene": "Close-up of one hand drawing a precise straight line with a black technical pen along a steel ruler on blank pale blue-grey tracing paper, a few faint construction lines, absolutely no writing and no numbers, soft daylight, the top third of the frame calm and empty.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/404-calque.jpg",
+  "nom": "grok/404-calque",
+  "role": "404",
+  "page": "404",
+  "emplacement": "Page 404 · en tête de page",
+  "priorite": "indispensable",
+  "mobile": "4:3",
+  "zone_texte": "gauche",
+  "alt": "Un rouleau de calque posé seul sur un établi blanc vide",
+  "consigne_scene": "A single roll of blank pale blue-grey tracing paper lying on an otherwise empty white workbench, half unrolled, soft side light from the right, a gentle touch of humour in the emptiness, the left half of the frame calm, no writing.",
+  "beaute": 4
+ }
+]

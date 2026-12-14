@@ -1,0 +1,2479 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-sombre.png",
+    "role": "logo",
+    "alt": "Labo Perspectives",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "e1116593432d51d2",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 16508,
+      "logo-480.webp": 36238
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Labo Perspectives\", sizes: '240px' })"
+  },
+  "labo-ouverture": {
+    "nom": "labo-ouverture",
+    "source": "recu/accueil-laboperspectives-2.jpg",
+    "role": "ouverture",
+    "alt": "Laboratoire Denil : établis blancs à plateau bois, lampes et sièges noirs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f532f7c1488d2e7d",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 47%"
+    },
+    "cadrage": "54% 50%",
+    "sujet": {
+      "x": 26.5,
+      "y": 32.7,
+      "l": 55.9,
+      "h": 36.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 6,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1210
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "labo-ouverture-640.webp",
+      "labo-ouverture-1280.webp",
+      "labo-ouverture-1920.webp",
+      "labo-ouverture-mobile-640.webp",
+      "labo-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "labo-ouverture-640.webp": 30632,
+      "labo-ouverture-1280.webp": 76156,
+      "labo-ouverture-1920.webp": 120260,
+      "labo-ouverture-mobile-640.webp": 45126,
+      "labo-ouverture-mobile-1080.webp": 77594
+    },
+    "media": "c.media({ nom: 'labo-ouverture', alt: \"Laboratoire Denil : établis blancs à plateau bois, lampes et sièges noirs\", cadrage: '54% 50%', cadrageMobile: '50% 47%', sizes: '100vw', priorite: true })"
+  },
+  "labo-pose": {
+    "nom": "labo-pose",
+    "source": "recu/accueil-laboperspectives-3.jpg",
+    "role": "section-fond",
+    "alt": "Laboratoire Denil : plateau ouvert, établis sous leurs lampes face aux fenêtres",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "058f6082bd48a7a8",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 48%"
+    },
+    "cadrage": "46% 48%",
+    "sujet": {
+      "x": 15,
+      "y": 32.4,
+      "l": 61.7,
+      "h": 32.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1956,
+      "height": 1100,
+      "source": [
+        2000,
+        1100
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "labo-pose-640.webp",
+      "labo-pose-1280.webp",
+      "labo-pose-1920.webp",
+      "labo-pose-mobile-640.webp",
+      "labo-pose-mobile-1080.webp"
+    ],
+    "poids": {
+      "labo-pose-640.webp": 31364,
+      "labo-pose-1280.webp": 94122,
+      "labo-pose-1920.webp": 161138,
+      "labo-pose-mobile-640.webp": 50080,
+      "labo-pose-mobile-1080.webp": 89734
+    },
+    "media": "c.media({ nom: 'labo-pose', alt: \"Laboratoire Denil : plateau ouvert, établis sous leurs lampes face aux fenêtres\", cadrage: '46% 48%', cadrageMobile: '50% 48%', sizes: '100vw' })"
+  },
+  "denil-1": {
+    "nom": "denil-1",
+    "source": "recu/laboratoire-denil-3.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Denil : postes de travail face aux fenêtres",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f3b6efc7bdd8cd9d",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 18.2,
+      "y": 33.8,
+      "l": 64.5,
+      "h": 30.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 122,
+      "top": 0,
+      "width": 1596,
+      "height": 1064,
+      "source": [
+        2000,
+        1064
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "denil-1-480.webp",
+      "denil-1-960.webp",
+      "denil-1-1600.webp"
+    ],
+    "poids": {
+      "denil-1-480.webp": 21096,
+      "denil-1-960.webp": 64020,
+      "denil-1-1600.webp": 123892
+    },
+    "media": "c.media({ nom: 'denil-1', alt: \"Laboratoire Denil : postes de travail face aux fenêtres\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "denil-2": {
+    "nom": "denil-2",
+    "source": "recu/laboratoire-denil.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Denil : poste de travail et sièges",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c4679ab4ff3f772a",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 12.3,
+      "y": 26.5,
+      "l": 73.3,
+      "h": 25
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 70,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        1813,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "denil-2-480.webp",
+      "denil-2-960.webp",
+      "denil-2-1600.webp"
+    ],
+    "poids": {
+      "denil-2-480.webp": 34482,
+      "denil-2-960.webp": 86826,
+      "denil-2-1600.webp": 156738
+    },
+    "media": "c.media({ nom: 'denil-2', alt: \"Laboratoire Denil : poste de travail et sièges\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "denil-3": {
+    "nom": "denil-3",
+    "source": "recu/laboratoire-denil-2.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Denil : vue d'ensemble derrière la cloison vitrée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "2d46238b893eb782",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 7.5,
+      "y": 35.3,
+      "l": 78.4,
+      "h": 27.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 159,
+      "top": 0,
+      "width": 1802,
+      "height": 1201,
+      "source": [
+        2000,
+        1201
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "denil-3-480.webp",
+      "denil-3-960.webp",
+      "denil-3-1600.webp"
+    ],
+    "poids": {
+      "denil-3-480.webp": 22318,
+      "denil-3-960.webp": 63660,
+      "denil-3-1600.webp": 122930
+    },
+    "media": "c.media({ nom: 'denil-3', alt: \"Laboratoire Denil : vue d'ensemble derrière la cloison vitrée\", cadrage: '50% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "beaupere-1": {
+    "nom": "beaupere-1",
+    "source": "recu/laboratoire-beaupere.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Beaupère : établis en courbe sous les lampes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "086c9aa1ec282e64",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "44% 50%",
+    "sujet": {
+      "x": 13.2,
+      "y": 30.7,
+      "l": 57.4,
+      "h": 39.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 9,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "beaupere-1-480.webp",
+      "beaupere-1-960.webp",
+      "beaupere-1-1600.webp"
+    ],
+    "poids": {
+      "beaupere-1-480.webp": 18498,
+      "beaupere-1-960.webp": 49644,
+      "beaupere-1-1600.webp": 104462
+    },
+    "media": "c.media({ nom: 'beaupere-1', alt: \"Laboratoire Beaupère : établis en courbe sous les lampes\", cadrage: '44% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "beaupere-2": {
+    "nom": "beaupere-2",
+    "source": "recu/laboratoire-beaupere-2.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Beaupère : postes en enfilade",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e7a6fad04a641760",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 25,
+      "y": 35.6,
+      "l": 42.6,
+      "h": 29.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 99,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "beaupere-2-480.webp",
+      "beaupere-2-960.webp",
+      "beaupere-2-1600.webp"
+    ],
+    "poids": {
+      "beaupere-2-480.webp": 16200,
+      "beaupere-2-960.webp": 42910,
+      "beaupere-2-1600.webp": 91362
+    },
+    "media": "c.media({ nom: 'beaupere-2', alt: \"Laboratoire Beaupère : postes en enfilade\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "beaupere-3": {
+    "nom": "beaupere-3",
+    "source": "recu/accueil-laboperspectives.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Beaupère : la salle céramique",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e3a2faded53a8979",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 30%",
+    "sujet": {
+      "x": 36.8,
+      "y": 8.3,
+      "l": 29.4,
+      "h": 41.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "beaupere-3-480.webp",
+      "beaupere-3-960.webp",
+      "beaupere-3-1600.webp"
+    ],
+    "poids": {
+      "beaupere-3-480.webp": 15664,
+      "beaupere-3-960.webp": 41250,
+      "beaupere-3-1600.webp": 86502
+    },
+    "media": "c.media({ nom: 'beaupere-3', alt: \"Laboratoire Beaupère : la salle céramique\", cadrage: '53% 30%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grall-1": {
+    "nom": "grall-1",
+    "source": "recu/laboratoire-grall-laboperspectives.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Grall : établis le long des fenêtres, lampes au-dessus",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0b9be48b39fe9212",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "48% 39%",
+    "sujet": {
+      "x": 26.5,
+      "y": 23.5,
+      "l": 44.1,
+      "h": 32.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grall-1-480.webp",
+      "grall-1-960.webp",
+      "grall-1-1600.webp"
+    ],
+    "poids": {
+      "grall-1-480.webp": 17972,
+      "grall-1-960.webp": 53636,
+      "grall-1-1600.webp": 111170
+    },
+    "media": "c.media({ nom: 'grall-1', alt: \"Laboratoire Grall : établis le long des fenêtres, lampes au-dessus\", cadrage: '48% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grall-2": {
+    "nom": "grall-2",
+    "source": "recu/laboratoire-grall-laboperspectives-2.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Grall : retour d'établi et étagères",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c68bbdde2987806f",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 40%",
+    "sujet": {
+      "x": 20.6,
+      "y": 23.5,
+      "l": 52.9,
+      "h": 35.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grall-2-480.webp",
+      "grall-2-960.webp",
+      "grall-2-1600.webp"
+    ],
+    "poids": {
+      "grall-2-480.webp": 15732,
+      "grall-2-960.webp": 44624,
+      "grall-2-1600.webp": 88052
+    },
+    "media": "c.media({ nom: 'grall-2', alt: \"Laboratoire Grall : retour d'établi et étagères\", cadrage: '46% 40%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grall-3": {
+    "nom": "grall-3",
+    "source": "recu/laboratoire-grall-laboperspectives-3.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Grall : postes et rangements",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "302ed587dc02e747",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 39%",
+    "sujet": {
+      "x": 39.7,
+      "y": 19.1,
+      "l": 32.4,
+      "h": 44.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grall-3-480.webp",
+      "grall-3-960.webp",
+      "grall-3-1600.webp"
+    ],
+    "poids": {
+      "grall-3-480.webp": 16912,
+      "grall-3-960.webp": 41126,
+      "grall-3-1600.webp": 78558
+    },
+    "media": "c.media({ nom: 'grall-3', alt: \"Laboratoire Grall : postes et rangements\", cadrage: '57% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "lg-caraibes-1": {
+    "nom": "lg-caraibes-1",
+    "source": "recu/laboratoire-lg-caraibes-laboperspectives-3.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire LG Caraïbes : îlot de postes et sièges gris",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "298f48e6fefc9923",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "58% 57%",
+    "sujet": {
+      "x": 47.8,
+      "y": 43.5,
+      "l": 31.3,
+      "h": 56.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 167,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lg-caraibes-1-480.webp",
+      "lg-caraibes-1-960.webp",
+      "lg-caraibes-1-1600.webp"
+    ],
+    "poids": {
+      "lg-caraibes-1-480.webp": 15146,
+      "lg-caraibes-1-960.webp": 39020,
+      "lg-caraibes-1-1600.webp": 73978
+    },
+    "media": "c.media({ nom: 'lg-caraibes-1', alt: \"Laboratoire LG Caraïbes : îlot de postes et sièges gris\", cadrage: '58% 57%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "lg-caraibes-2": {
+    "nom": "lg-caraibes-2",
+    "source": "recu/laboratoire-lg-caraibes-laboperspectives.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire LG Caraïbes : îlot de postes face à face",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4ef369f1c41a02af",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 36%",
+    "sujet": {
+      "x": 41.2,
+      "y": 17,
+      "l": 36.1,
+      "h": 26.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "lg-caraibes-2-480.webp",
+      "lg-caraibes-2-960.webp",
+      "lg-caraibes-2-1600.webp"
+    ],
+    "poids": {
+      "lg-caraibes-2-480.webp": 12074,
+      "lg-caraibes-2-960.webp": 31582,
+      "lg-caraibes-2-1600.webp": 58402
+    },
+    "media": "c.media({ nom: 'lg-caraibes-2', alt: \"Laboratoire LG Caraïbes : îlot de postes face à face\", cadrage: '56% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "lg-caraibes-3": {
+    "nom": "lg-caraibes-3",
+    "source": "recu/laboratoire-lg-caraibes-laboperspectives-2.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire LG Caraïbes : poste équipé",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "fc52034c82daa7d3",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "65% 52%",
+    "sujet": {
+      "x": 41.2,
+      "y": 25.5,
+      "l": 47.1,
+      "h": 49.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 167,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "lg-caraibes-3-480.webp",
+      "lg-caraibes-3-960.webp",
+      "lg-caraibes-3-1600.webp"
+    ],
+    "poids": {
+      "lg-caraibes-3-480.webp": 13256,
+      "lg-caraibes-3-960.webp": 30106,
+      "lg-caraibes-3-1600.webp": 54982
+    },
+    "media": "c.media({ nom: 'lg-caraibes-3', alt: \"Laboratoire LG Caraïbes : poste équipé\", cadrage: '65% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "iclinic-1": {
+    "nom": "iclinic-1",
+    "source": "recu/laboratoire-iclinic.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Iclinic : salle de travail en U, mobilier gris",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9515d7ecb6a8ceca",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 32.4,
+      "y": 31.9,
+      "l": 26.5,
+      "h": 33.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 29,
+      "width": 1500,
+      "height": 1000,
+      "source": [
+        1500,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "iclinic-1-480.webp",
+      "iclinic-1-960.webp",
+      "iclinic-1-1600.webp"
+    ],
+    "poids": {
+      "iclinic-1-480.webp": 10204,
+      "iclinic-1-960.webp": 25824,
+      "iclinic-1-1600.webp": 52086
+    },
+    "media": "c.media({ nom: 'iclinic-1', alt: \"Laboratoire Iclinic : salle de travail en U, mobilier gris\", cadrage: '46% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "iclinic-2": {
+    "nom": "iclinic-2",
+    "source": "recu/laboratoire-iclinic-2.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Iclinic : postes et sièges",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "add12d355138a660",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "44% 49%",
+    "sujet": {
+      "x": 13.2,
+      "y": 34.5,
+      "l": 64.7,
+      "h": 31.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1116,
+      "height": 744,
+      "source": [
+        1116,
+        874
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1116 px après recadrage)"
+    ],
+    "fichiers": [
+      "iclinic-2-480.webp",
+      "iclinic-2-960.webp",
+      "iclinic-2-1600.webp"
+    ],
+    "poids": {
+      "iclinic-2-480.webp": 11260,
+      "iclinic-2-960.webp": 25110,
+      "iclinic-2-1600.webp": 46684
+    },
+    "media": "c.media({ nom: 'iclinic-2', alt: \"Laboratoire Iclinic : postes et sièges\", cadrage: '44% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "iclinic-3": {
+    "nom": "iclinic-3",
+    "source": "recu/laboratoire-iclinic-3.jpg",
+    "role": "galerie",
+    "alt": "Laboratoire Iclinic : poste équipé",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8eab000255bf9d37",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      960,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "59% 50%",
+    "sujet": {
+      "x": 47.9,
+      "y": 40.4,
+      "l": 22.1,
+      "h": 25.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 22,
+      "width": 1134,
+      "height": 756,
+      "source": [
+        1134,
+        850
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,41 fois (source de 1134 px après recadrage)"
+    ],
+    "fichiers": [
+      "iclinic-3-480.webp",
+      "iclinic-3-960.webp",
+      "iclinic-3-1600.webp"
+    ],
+    "poids": {
+      "iclinic-3-480.webp": 13390,
+      "iclinic-3-960.webp": 32310,
+      "iclinic-3-1600.webp": 57508
+    },
+    "media": "c.media({ nom: 'iclinic-3', alt: \"Laboratoire Iclinic : poste équipé\", cadrage: '59% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "rendu-3d": {
+    "nom": "rendu-3d",
+    "source": "recu/savoir-faire.png",
+    "role": "carte-service",
+    "alt": "Rendu 3D d'un projet de laboratoire : établis blancs en L",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c95602cb95bdfa35",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "48% 48%",
+    "sujet": {
+      "x": 3.5,
+      "y": 32.9,
+      "l": 76,
+      "h": 40.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 779,
+      "height": 584,
+      "source": [
+        806,
+        584
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "806 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 779 px après recadrage)"
+    ],
+    "fichiers": [
+      "rendu-3d-480.webp",
+      "rendu-3d-640.webp",
+      "rendu-3d-1168.webp"
+    ],
+    "poids": {
+      "rendu-3d-480.webp": 7626,
+      "rendu-3d-640.webp": 11236,
+      "rendu-3d-1168.webp": 23550
+    },
+    "media": "c.media({ nom: 'rendu-3d', alt: \"Rendu 3D d'un projet de laboratoire : établis blancs en L\", cadrage: '48% 48%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "rendu-poste": {
+    "nom": "rendu-poste",
+    "source": "recu/savoir-faire-3.png",
+    "role": "carte-service",
+    "alt": "Rendu 3D d'un poste de travail double avec ses lampes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7cb7605d63600612",
+    "ratio": "4:3",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "52% 43%",
+    "sujet": {
+      "x": 9.7,
+      "y": 21.6,
+      "l": 85.9,
+      "h": 59.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 4,
+      "top": 0,
+      "width": 557,
+      "height": 418,
+      "source": [
+        561,
+        418
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168",
+      "561 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,15 fois (source de 557 px après recadrage)"
+    ],
+    "fichiers": [
+      "rendu-poste-480.webp",
+      "rendu-poste-640.webp"
+    ],
+    "poids": {
+      "rendu-poste-480.webp": 13578,
+      "rendu-poste-640.webp": 18396
+    },
+    "media": "c.media({ nom: 'rendu-poste', alt: \"Rendu 3D d'un poste de travail double avec ses lampes\", cadrage: '52% 43%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "plan-2d": {
+    "nom": "plan-2d",
+    "source": "recu/savoir-faire-2.png",
+    "role": "vignette",
+    "alt": "Plan 2D d'un laboratoire avec ses meubles et leurs références",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "fc27f209b0a14855",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "53% 44%",
+    "sujet": {
+      "x": 33.1,
+      "y": 1.2,
+      "l": 60.2,
+      "h": 98.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 5,
+      "width": 618,
+      "height": 412,
+      "source": [
+        618,
+        430
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "618 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "plan-2d-480.webp",
+      "plan-2d-640.webp"
+    ],
+    "poids": {
+      "plan-2d-480.webp": 26230,
+      "plan-2d-640.webp": 39708
+    },
+    "media": "c.media({ nom: 'plan-2d', alt: \"Plan 2D d'un laboratoire avec ses meubles et leurs références\", cadrage: '53% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "elevation-poste": {
+    "nom": "elevation-poste",
+    "source": "recu/savoir-faire-4.png",
+    "role": "vignette",
+    "alt": "Plan d'élévation d'un poste de travail double",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "007e93ac2e87f384",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "52% 46%",
+    "sujet": {
+      "x": 21.5,
+      "y": 27.9,
+      "l": 66,
+      "h": 56.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 8,
+      "top": 0,
+      "width": 491,
+      "height": 327,
+      "source": [
+        499,
+        327
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1280",
+      "499 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,3 fois (source de 491 px après recadrage)"
+    ],
+    "fichiers": [
+      "elevation-poste-480.webp",
+      "elevation-poste-640.webp"
+    ],
+    "poids": {
+      "elevation-poste-480.webp": 8064,
+      "elevation-poste-640.webp": 10162
+    },
+    "media": "c.media({ nom: 'elevation-poste', alt: \"Plan d'élévation d'un poste de travail double\", cadrage: '52% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 2' })"
+  },
+  "rossi-ilot": {
+    "nom": "rossi-ilot",
+    "source": "recu/rossi-caws-laboperspectives.png",
+    "role": "carte-service",
+    "alt": "Îlot de travail Rossi Caws en rendu 3D, plateaux bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4275ecebfd7437fb",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 51%",
+    "sujet": {
+      "x": 1.2,
+      "y": 20.3,
+      "l": 98,
+      "h": 62.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 860,
+      "height": 573,
+      "source": [
+        876,
+        573
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "876 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,36 fois (source de 860 px après recadrage)"
+    ],
+    "fichiers": [
+      "rossi-ilot-480.webp",
+      "rossi-ilot-640.webp",
+      "rossi-ilot-1168.webp"
+    ],
+    "poids": {
+      "rossi-ilot-480.webp": 10834,
+      "rossi-ilot-640.webp": 15588,
+      "rossi-ilot-1168.webp": 29550
+    },
+    "media": "c.media({ nom: 'rossi-ilot', alt: \"Îlot de travail Rossi Caws en rendu 3D, plateaux bois\", cadrage: '50% 51%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "rossi-meuble": {
+    "nom": "rossi-meuble",
+    "source": "recu/rossi-caws-laboperspectives-2.png",
+    "role": "carte-service",
+    "alt": "Meubles bas Rossi Caws à tiroirs, poignées orange",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a31ec29c44f2ac10",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 14.8,
+      "l": 100,
+      "h": 76.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 120,
+      "top": 0,
+      "width": 668,
+      "height": 445,
+      "source": [
+        890,
+        445
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168",
+      "890 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "rossi-meuble-480.webp",
+      "rossi-meuble-640.webp"
+    ],
+    "poids": {
+      "rossi-meuble-480.webp": 3730,
+      "rossi-meuble-640.webp": 5250
+    },
+    "media": "c.media({ nom: 'rossi-meuble', alt: \"Meubles bas Rossi Caws à tiroirs, poignées orange\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "dental-art-poste": {
+    "nom": "dental-art-poste",
+    "source": "recu/dental-art-laboperspectives-2.jpg",
+    "role": "carte-service",
+    "alt": "Poste Dental Art en inox, rampe d'aspiration perforée",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e9d7afdf2662d6c4",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "46% 33%",
+    "sujet": {
+      "x": 7.1,
+      "y": 5.6,
+      "l": 87.8,
+      "h": 53.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 503,
+      "height": 503,
+      "source": [
+        513,
+        503
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168",
+      "513 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,27 fois (source de 503 px après recadrage)"
+    ],
+    "fichiers": [
+      "dental-art-poste-480.webp",
+      "dental-art-poste-640.webp"
+    ],
+    "poids": {
+      "dental-art-poste-480.webp": 21800,
+      "dental-art-poste-640.webp": 30826
+    },
+    "media": "c.media({ nom: 'dental-art-poste', alt: \"Poste Dental Art en inox, rampe d'aspiration perforée\", cadrage: '46% 33%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '1 / 1' })"
+  },
+  "dental-art-salle": {
+    "nom": "dental-art-salle",
+    "source": "recu/dental-art-laboperspectives.jpg",
+    "role": "carte-service",
+    "alt": "Salle équipée en mobilier Dental Art, tiroirs de couleurs",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "799f6cc2b1cf26bd",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "50% 44%",
+    "sujet": {
+      "x": 10.5,
+      "y": 33.8,
+      "l": 87,
+      "h": 20.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 130,
+      "top": 0,
+      "width": 675,
+      "height": 450,
+      "source": [
+        974,
+        450
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 1168",
+      "974 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "dental-art-salle-480.webp",
+      "dental-art-salle-640.webp"
+    ],
+    "poids": {
+      "dental-art-salle-480.webp": 19946,
+      "dental-art-salle-640.webp": 29558
+    },
+    "media": "c.media({ nom: 'dental-art-salle', alt: \"Salle équipée en mobilier Dental Art, tiroirs de couleurs\", cadrage: '50% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "logo-zubler": {
+    "nom": "logo-zubler",
+    "source": "recu/zubler-laboperspectives.jpg",
+    "role": "logo-client",
+    "alt": "Zubler",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "52ae7dbed226bf87",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-zubler-160.webp",
+      "logo-zubler-320.webp"
+    ],
+    "poids": {
+      "logo-zubler-160.webp": 1398,
+      "logo-zubler-320.webp": 2230
+    },
+    "media": "c.media({ nom: 'logo-zubler', alt: \"Zubler\", sizes: '160px' })"
+  },
+  "ref-denil": {
+    "nom": "ref-denil",
+    "source": "recu/quelques-references.jpg",
+    "role": "logo-client",
+    "alt": "Dental lab Denil",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "d614adeef95b686f",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ref-denil-160.webp",
+      "ref-denil-320.webp"
+    ],
+    "poids": {
+      "ref-denil-160.webp": 3208,
+      "ref-denil-320.webp": 6264
+    },
+    "media": "c.media({ nom: 'ref-denil', alt: \"Dental lab Denil\", sizes: '160px' })"
+  },
+  "ref-foch": {
+    "nom": "ref-foch",
+    "source": "recu/quelques-references-2.jpg",
+    "role": "logo-client",
+    "alt": "Fondation Foch",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "00bed6fe0c91fd29",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ref-foch-160.webp",
+      "ref-foch-320.webp"
+    ],
+    "poids": {
+      "ref-foch-160.webp": 1814,
+      "ref-foch-320.webp": 3790
+    },
+    "media": "c.media({ nom: 'ref-foch', alt: \"Fondation Foch\", sizes: '160px' })"
+  },
+  "ref-paris-descartes": {
+    "nom": "ref-paris-descartes",
+    "source": "recu/realisations-laboperspectives-2.jpg",
+    "role": "logo-client",
+    "alt": "Université Paris Descartes, faculté de chirurgie dentaire",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "b1be2875b82b20ac",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ref-paris-descartes-160.webp",
+      "ref-paris-descartes-320.webp"
+    ],
+    "poids": {
+      "ref-paris-descartes-160.webp": 736,
+      "ref-paris-descartes-320.webp": 2218
+    },
+    "media": "c.media({ nom: 'ref-paris-descartes', alt: \"Université Paris Descartes, faculté de chirurgie dentaire\", sizes: '160px' })"
+  },
+  "grok/contact-ouverture": {
+    "nom": "grok/contact-ouverture",
+    "source": "recu/grok/contact-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Table à dessin avec un calque vierge, un réglet et un crayon rouge",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "66709fd330f9d390",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "76% 50%"
+    },
+    "cadrage": "82% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-ouverture-640.webp",
+      "grok/contact-ouverture-1280.webp",
+      "grok/contact-ouverture-1920.webp",
+      "grok/contact-ouverture-mobile-640.webp",
+      "grok/contact-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/contact-ouverture-640.webp": 9414,
+      "grok/contact-ouverture-1280.webp": 26132,
+      "grok/contact-ouverture-1920.webp": 52088,
+      "grok/contact-ouverture-mobile-640.webp": 11090,
+      "grok/contact-ouverture-mobile-1080.webp": 25570
+    },
+    "media": "c.media({ nom: 'grok/contact-ouverture', alt: \"Table à dessin avec un calque vierge, un réglet et un crayon rouge\", cadrage: '82% 50%', cadrageMobile: '76% 50%', sizes: '100vw', priorite: true })"
+  },
+  "grok/partenaires-ouverture": {
+    "nom": "grok/partenaires-ouverture",
+    "source": "recu/grok/partenaires-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Échantillons de matériaux de mobilier : inox brossé, stratifié blanc, placage de hêtre, poignée chromée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "04d5dbd971f15a4a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "59% 61%"
+    },
+    "cadrage": "69% 61%",
+    "sujet": {
+      "x": 50,
+      "y": 22.2,
+      "l": 34.4,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.94,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.69,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/partenaires-ouverture-640.webp",
+      "grok/partenaires-ouverture-1280.webp",
+      "grok/partenaires-ouverture-1920.webp",
+      "grok/partenaires-ouverture-mobile-640.webp",
+      "grok/partenaires-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/partenaires-ouverture-640.webp": 6128,
+      "grok/partenaires-ouverture-1280.webp": 56850,
+      "grok/partenaires-ouverture-1920.webp": 135272,
+      "grok/partenaires-ouverture-mobile-640.webp": 11794,
+      "grok/partenaires-ouverture-mobile-1080.webp": 63040
+    },
+    "media": "c.media({ nom: 'grok/partenaires-ouverture', alt: \"Échantillons de matériaux de mobilier : inox brossé, stratifié blanc, placage de hêtre, poignée chromée\", cadrage: '69% 61%', cadrageMobile: '59% 61%', sizes: '100vw', priorite: true })"
+  },
+  "grok/poussiere-lumiere": {
+    "nom": "grok/poussiere-lumiere",
+    "source": "recu/grok/poussiere-lumiere.jpg",
+    "role": "section-fond",
+    "alt": "Fine poussière blanche suspendue dans un rayon de lumière",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "2d24d90e3a4fa6ce",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 34%"
+    },
+    "cadrage": "78% 34%",
+    "sujet": {
+      "x": 50,
+      "y": 0,
+      "l": 50,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.94,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.86,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/poussiere-lumiere-640.webp",
+      "grok/poussiere-lumiere-1280.webp",
+      "grok/poussiere-lumiere-1920.webp",
+      "grok/poussiere-lumiere-mobile-640.webp",
+      "grok/poussiere-lumiere-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/poussiere-lumiere-640.webp": 5464,
+      "grok/poussiere-lumiere-1280.webp": 21202,
+      "grok/poussiere-lumiere-1920.webp": 42310,
+      "grok/poussiere-lumiere-mobile-640.webp": 18928,
+      "grok/poussiere-lumiere-mobile-1080.webp": 41694
+    },
+    "media": "c.media({ nom: 'grok/poussiere-lumiere', alt: \"Fine poussière blanche suspendue dans un rayon de lumière\", cadrage: '78% 34%', cadrageMobile: '51% 34%', sizes: '100vw' })"
+  },
+  "grok/geste-ceramique": {
+    "nom": "grok/geste-ceramique",
+    "source": "recu/grok/geste-ceramique.jpg",
+    "role": "carte-service",
+    "alt": "Mains d'un prothésiste dentaire qui monte la céramique au pinceau sous la lampe",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 3,
+    "empreinte": "a997c1a1cf7aff01",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "62% 50%",
+    "sujet": {
+      "x": 18.8,
+      "y": 22.7,
+      "l": 81.2,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.6,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/geste-ceramique-480.webp",
+      "grok/geste-ceramique-640.webp",
+      "grok/geste-ceramique-1168.webp"
+    ],
+    "poids": {
+      "grok/geste-ceramique-480.webp": 9598,
+      "grok/geste-ceramique-640.webp": 13784,
+      "grok/geste-ceramique-1168.webp": 29052
+    },
+    "media": "c.media({ nom: 'grok/geste-ceramique', alt: \"Mains d'un prothésiste dentaire qui monte la céramique au pinceau sous la lampe\", cadrage: '62% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/trace-calque": {
+    "nom": "grok/trace-calque",
+    "source": "recu/grok/trace-calque.jpg",
+    "role": "ouverture",
+    "alt": "Main qui trace une ligne au tire-ligne sur un calque",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9abdeafbe05c690f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "40% 68%"
+    },
+    "cadrage": "30% 68%",
+    "sujet": {
+      "x": 0,
+      "y": 33.3,
+      "l": 78.1,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.79,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/trace-calque-640.webp",
+      "grok/trace-calque-1280.webp",
+      "grok/trace-calque-1920.webp",
+      "grok/trace-calque-mobile-640.webp",
+      "grok/trace-calque-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/trace-calque-640.webp": 8996,
+      "grok/trace-calque-1280.webp": 23066,
+      "grok/trace-calque-1920.webp": 39680,
+      "grok/trace-calque-mobile-640.webp": 11238,
+      "grok/trace-calque-mobile-1080.webp": 23312
+    },
+    "media": "c.media({ nom: 'grok/trace-calque', alt: \"Main qui trace une ligne au tire-ligne sur un calque\", cadrage: '30% 68%', cadrageMobile: '40% 68%', sizes: '100vw', priorite: true })"
+  },
+  "grok/404-calque": {
+    "nom": "grok/404-calque",
+    "source": "recu/grok/404-calque.jpg",
+    "role": "404",
+    "alt": "Un rouleau de calque posé seul sur un établi blanc vide",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a5d839996ad88222",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "46% 25%"
+    },
+    "cadrage": "56% 25%",
+    "sujet": {
+      "x": 21.9,
+      "y": 0,
+      "l": 75,
+      "h": 61.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.93,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "grok/404-calque-640.webp",
+      "grok/404-calque-1280.webp",
+      "grok/404-calque-1600.webp",
+      "grok/404-calque-mobile-640.webp",
+      "grok/404-calque-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/404-calque-640.webp": 5826,
+      "grok/404-calque-1280.webp": 15412,
+      "grok/404-calque-1600.webp": 22574,
+      "grok/404-calque-mobile-640.webp": 7722,
+      "grok/404-calque-mobile-1080.webp": 16998
+    },
+    "media": "c.media({ nom: 'grok/404-calque', alt: \"Un rouleau de calque posé seul sur un établi blanc vide\", cadrage: '56% 25%', cadrageMobile: '46% 25%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

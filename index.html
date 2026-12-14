@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Labo Perspectives : aménagement de laboratoires dentaires clé en main</title>
+<meta name="description" content="Conception, aménagement et installation de laboratoires de prothèse dentaire depuis 40 ans : étude, plan 3D avec rendu, plan 2D et devis, fabrication et suivi de chantier. Esbly (77).">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://laboperspectives-maquette.vercel.app/">
+<style>:root{--fond:#EEF2F4;--texte:#12304D;--voile-fond:#12304D;--ouverture-fond:#EEF2F4;--menu-fond:#12304D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/zilla-slab-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/onest-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Zilla Slab';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Onest';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Zilla Secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Onest Secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEF2F4">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Labo Perspectives">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Labo Perspectives : aménagement de laboratoires dentaires clé en main">
+<meta property="og:description" content="Conception, aménagement et installation de laboratoires de prothèse dentaire depuis 40 ans : étude, plan 3D avec rendu, plan 2D et devis, fabrication et suivi de chantier. Esbly (77).">
+<meta property="og:url" content="https://laboperspectives-maquette.vercel.app/">
+<meta property="og:image" content="https://laboperspectives-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Labo Perspectives : un laboratoire de prothèse dentaire aménagé">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Labo Perspectives","description":"Conception, aménagement et installation de mobilier pour laboratoires, principalement de prothèse dentaire.","address":{"@type":"PostalAddress","streetAddress":"58, rue Gambetta","postalCode":"77450","addressLocality":"Esbly","addressCountry":"FR"},"telephone":"+33160042263","email":"psevin@laboperspectives.fr","url":"https://www.laboperspectives.fr"}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-entete-clair.png" alt="" width="122" height="64"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-plein.png" alt="" width="749" height="392" data-ouverture-objet>
+    <span class="ouverture-trait"><i></i></span>
+  <p class="ouverture-ligne">Laboratoires dentaires · 40 ans</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Labo Perspectives" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo-entete.png" alt="" width="84" height="44">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/savoir-faire" data-libelle="Savoir-faire">Savoir-faire</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/partenaires" data-libelle="Partenaires">Partenaires</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#etude" data-libelle="Contact">Demander une étude</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/savoir-faire" class="menu-lien" data-libelle="Savoir-faire">Savoir-faire</a></li><li style="--i:2"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:3"><a href="/partenaires" class="menu-lien" data-libelle="Partenaires">Partenaires</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33160042263">Appeler 01 60 04 22 63</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <div class="hero-texte">
+    <p class="surtitre hero-sur" data-anime="gsap">Aménagement de laboratoires dentaires</p>
+    <h1 class="hero-titre" data-anime="gsap"><span class="hero-ligne">Votre labo,</span> <span class="hero-ligne">vu avant</span> <span class="hero-ligne hero-ligne--rouge">d&#39;être construit</span></h1>
+    <p class="hero-intro masque-ecran-bas" data-anime="gsap">Conception et aménagement clé en main : étude, plan 3D avec rendu, plan 2D et devis, fabrication et suivi de chantier.</p>
+    <p class="hero-actions" data-anime="gsap">
+      <a href="/contact#etude" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Demander une étude</a>
+      <a href="/realisations" class="bouton bouton--contour masque-ecran-tres-bas" data-libelle="Réalisations">Voir les réalisations</a>
+    </p>
+    <p class="hero-info" data-anime="gsap"><span data-info-cle>40 ans d&#39;expérience dans le dentaire</span><span class="hero-lieu">Esbly · Seine-et-Marne</span></p>
+  </div>
+  <div class="hero-visuel" data-effet="trait-de-construction">
+    <figure class="media hero-media" data-prioritaire data-iris-centre style="--cadrage:55% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/labo-ouverture-mobile-640.webp 640w, /assets/images/labo-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 56vw">
+    <img src="/assets/images/labo-ouverture-1280.webp" srcset="/assets/images/labo-ouverture-640.webp 640w, /assets/images/labo-ouverture-1280.webp 1280w, /assets/images/labo-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 56vw" alt="Laboratoire de prothèse dentaire aménagé : établis alignés sous leurs lampes" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <svg class="hero-fourmis" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><rect x="0.5" y="0.5" width="99" height="99" vector-effect="non-scaling-stroke"/></svg>
+    <div class="cote hero-cote" aria-hidden="true" data-effet="cote-ouverture"><span class="cote-trait"></span><span class="cote-texte">du plan à la pose</span></div>
+  </div>
+</section>
+<section class="moment" id="methode" data-moment data-scene data-masque-barre data-effet="du-trait-au-labo" aria-labelledby="moment-titre">
+  <div class="moment-collant" data-collant data-entete-cache>
+    <div class="moment-panneau">
+      <p class="surtitre">La méthode, planche par planche</p>
+      <h2 id="moment-titre" class="moment-titre">Du trait au laboratoire</h2>
+      <p class="moment-consigne masque-ecran-bas">Faites défiler : votre projet passe par quatre planches.</p>
+      <div class="cartouche">
+        <p class="cartouche-ligne"><span>Labo Perspectives</span><span>Projet : votre laboratoire</span></p>
+        <p class="cartouche-planche"><span>Planche</span> <span class="cartouche-num" aria-live="polite"><span class="pl-n">PL 01</span> / 04</span></p>
+        <span class="cartouche-barre" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      </div>
+      <ol class="moment-etapes">
+        <li class="moment-etape" data-n="1">
+          <h3>L&#39;étude</h3>
+          <p>Un spécialiste se déplace et relève votre pièce. L&#39;étude tient compte de l&#39;ergonomie, de vos souhaits et de vos besoins à moyen et long terme.</p>
+        </li><li class="moment-etape" data-n="2">
+          <h3>Le plan 3D avec rendu</h3>
+          <p>La pièce se meuble. Une projection réaliste pour vérifier que tout correspond à vos attentes.</p>
+          <ul class="moment-legende"><li><b>1</b>Établis et mobilier · Dental Art, Rossi Caws</li><li><b>2</b>Aspiration centralisée · Zubler</li><li><b>3</b>Éclairage</li><li><b>4</b>Sièges · Dauphin</li></ul>
+        </li><li class="moment-etape" data-n="3">
+          <h3>Le plan 2D et le devis</h3>
+          <p>Vous recevez le plan 2D avec le devis. Rien n&#39;est fabriqué avant votre validation.</p>
+        </li><li class="moment-etape" data-n="4">
+          <h3>Fabrication et pose</h3>
+          <p>Une fois le projet validé, la fabrication démarre. Labo Perspectives suit le chantier jusqu&#39;à l&#39;installation.</p>
+        </li>
+      </ol>
+      <a href="/contact?projet=creation#etude" class="bouton moment-action" data-libelle="Contact">Demander l&#39;étude de mon laboratoire</a>
+    </div>
+    <div class="moment-scene">
+      <div class="moment-dessin" data-visuel><svg class="pl-dessin" viewBox="-360 -240 860 700" role="img" aria-label="Dessin du laboratoire qui se construit : pièce, établis, aspiration, lampes et sièges" preserveAspectRatio="xMidYMid meet">
+<g class="pl-murs"><polygon class="pl-mur-fond" points="0,0 415.7,240 415.7,56 0,-184"/><polygon class="pl-mur-gauche" points="0,0 -277.1,160 -277.1,-24 0,-184"/><polygon class="pl-sol" points="0,0 415.7,240 138.6,400 -277.1,160"/><polygon class="pl-vitre" points="103.9,-40 311.8,80 311.8,20 103.9,-100"/></g>
+<g class="pl-trace"><line x1="34.6" y1="20" x2="-242.5" y2="180" class="pl-trame" pathLength="1"/><line x1="69.3" y1="40" x2="-207.8" y2="200" class="pl-trame" pathLength="1"/><line x1="103.9" y1="60" x2="-173.2" y2="220" class="pl-trame" pathLength="1"/><line x1="138.6" y1="80" x2="-138.6" y2="240" class="pl-trame" pathLength="1"/><line x1="173.2" y1="100" x2="-103.9" y2="260" class="pl-trame" pathLength="1"/><line x1="207.8" y1="120" x2="-69.3" y2="280" class="pl-trame" pathLength="1"/><line x1="242.5" y1="140" x2="-34.6" y2="300" class="pl-trame" pathLength="1"/><line x1="277.1" y1="160" x2="0" y2="320" class="pl-trame" pathLength="1"/><line x1="311.8" y1="180" x2="34.6" y2="340" class="pl-trame" pathLength="1"/><line x1="346.4" y1="200" x2="69.3" y2="360" class="pl-trame" pathLength="1"/><line x1="381" y1="220" x2="103.9" y2="380" class="pl-trame" pathLength="1"/><line x1="-34.6" y1="20" x2="381" y2="260" class="pl-trame" pathLength="1"/><line x1="-69.3" y1="40" x2="346.4" y2="280" class="pl-trame" pathLength="1"/><line x1="-103.9" y1="60" x2="311.8" y2="300" class="pl-trame" pathLength="1"/><line x1="-138.6" y1="80" x2="277.1" y2="320" class="pl-trame" pathLength="1"/><line x1="-173.2" y1="100" x2="242.5" y2="340" class="pl-trame" pathLength="1"/><line x1="-207.8" y1="120" x2="207.8" y2="360" class="pl-trame" pathLength="1"/><line x1="-242.5" y1="140" x2="173.2" y2="380" class="pl-trame" pathLength="1"/><line x1="0" y1="0" x2="415.7" y2="240" pathLength="1"/><line x1="415.7" y1="240" x2="138.6" y2="400" pathLength="1"/><line x1="138.6" y1="400" x2="-277.1" y2="160" pathLength="1"/><line x1="-277.1" y1="160" x2="0" y2="0" pathLength="1"/><line x1="0" y1="0" x2="0" y2="-184" pathLength="1"/><line x1="415.7" y1="240" x2="415.7" y2="56" pathLength="1"/><line x1="-277.1" y1="160" x2="-277.1" y2="-24" pathLength="1"/><line x1="0" y1="-184" x2="415.7" y2="56" pathLength="1"/><line x1="0" y1="-184" x2="-277.1" y2="-24" pathLength="1"/><line x1="103.9" y1="-40" x2="311.8" y2="80" pathLength="1"/><line x1="311.8" y1="80" x2="311.8" y2="20" pathLength="1"/><line x1="311.8" y1="20" x2="103.9" y2="-100" pathLength="1"/><line x1="103.9" y1="-100" x2="103.9" y2="-40" pathLength="1"/><line x1="-194" y1="112" x2="-194" y2="-12" pathLength="1"/><line x1="-194" y1="-12" x2="-249.4" y2="20" pathLength="1"/><line x1="-249.4" y1="20" x2="-249.4" y2="144" pathLength="1"/></g>
+<g class="pl-cotes"><line x1="-322.2" y1="186" x2="93.5" y2="426" class="pl-cote" pathLength="1"/><line x1="-308.3" y1="178" x2="-336" y2="194" class="pl-cote" pathLength="1"/><line x1="107.4" y1="418" x2="79.7" y2="434" class="pl-cote" pathLength="1"/><line x1="460.7" y1="266" x2="183.6" y2="426" class="pl-cote" pathLength="1"/><line x1="446.9" y1="258" x2="474.6" y2="274" class="pl-cote" pathLength="1"/><line x1="169.7" y1="418" x2="197.4" y2="434" class="pl-cote" pathLength="1"/></g>
+<g class="pl-meuble" data-pl="aspiration"><polygon class="pl-unite-dessus" points="0,-80 41.6,-56 0,-32 -41.6,-56"/><polygon class="pl-unite-face" points="-41.6,32 0,56 0,-32 -41.6,-56"/><polygon class="pl-unite-cote" points="41.6,32 0,56 0,-32 41.6,-56"/></g><g class="pl-conduit"><polyline class="pl-tuyau" points="17.3,-66 17.3,-144 391.4,72" pathLength="1"/><line x1="117.8" y1="-86" x2="117.8" y2="8" class="pl-descente" pathLength="1"/><line x1="207.8" y1="-34" x2="207.8" y2="60" class="pl-descente" pathLength="1"/><line x1="297.9" y1="18" x2="297.9" y2="112" class="pl-descente" pathLength="1"/><line x1="388" y1="70" x2="388" y2="164" class="pl-descente" pathLength="1"/><polyline class="pl-flux" points="17.3,-66 17.3,-144 391.4,72"/></g><g class="pl-meuble" data-pl="comptoir"><polygon class="pl-boite-dessus" points="-69.3,-32 -24.2,-6 -135.1,58 -180.1,32"/><polygon class="pl-boite-face" points="-180.1,104 -135.1,130 -135.1,58 -180.1,32"/><polygon class="pl-boite-cote" points="-24.2,66 -135.1,130 -135.1,58 -24.2,-6"/><line x1="-174.9" y1="56.6" x2="-161.2" y2="64.5" class="pl-tiroir" pathLength="1"/><line x1="-174.9" y1="78.2" x2="-161.2" y2="86.1" class="pl-tiroir" pathLength="1"/></g><g class="pl-meuble" data-pl="etabli"><polygon class="pl-boite-dessus" points="62.4,-36 138.6,8 86.6,38 10.4,-6"/><polygon class="pl-boite-face" points="10.4,66 86.6,110 86.6,38 10.4,-6"/><polygon class="pl-boite-cote" points="138.6,80 86.6,110 86.6,38 138.6,8"/><line x1="15.6" y1="13.2" x2="42.4" y2="28.7" class="pl-tiroir" pathLength="1"/><line x1="15.6" y1="29.4" x2="42.4" y2="44.9" class="pl-tiroir" pathLength="1"/><line x1="15.6" y1="45.6" x2="42.4" y2="61.1" class="pl-tiroir" pathLength="1"/><polygon class="pl-plateau" points="62.4,-36 138.6,8 86.6,38 10.4,-6"/></g><g class="pl-meuble" data-pl="etabli"><polygon class="pl-boite-dessus" points="152.4,16 228.6,60 176.7,90 100.5,46"/><polygon class="pl-boite-face" points="100.5,118 176.7,162 176.7,90 100.5,46"/><polygon class="pl-boite-cote" points="228.6,132 176.7,162 176.7,90 228.6,60"/><line x1="105.7" y1="65.2" x2="132.5" y2="80.7" class="pl-tiroir" pathLength="1"/><line x1="105.7" y1="81.4" x2="132.5" y2="96.9" class="pl-tiroir" pathLength="1"/><line x1="105.7" y1="97.6" x2="132.5" y2="113.1" class="pl-tiroir" pathLength="1"/><polygon class="pl-plateau" points="152.4,16 228.6,60 176.7,90 100.5,46"/></g><g class="pl-meuble" data-pl="etabli"><polygon class="pl-boite-dessus" points="242.5,68 318.7,112 266.7,142 190.5,98"/><polygon class="pl-boite-face" points="190.5,170 266.7,214 266.7,142 190.5,98"/><polygon class="pl-boite-cote" points="318.7,184 266.7,214 266.7,142 318.7,112"/><line x1="195.7" y1="117.2" x2="222.5" y2="132.7" class="pl-tiroir" pathLength="1"/><line x1="195.7" y1="133.4" x2="222.5" y2="148.9" class="pl-tiroir" pathLength="1"/><line x1="195.7" y1="149.6" x2="222.5" y2="165.1" class="pl-tiroir" pathLength="1"/><polygon class="pl-plateau" points="242.5,68 318.7,112 266.7,142 190.5,98"/></g><g class="pl-meuble" data-pl="etabli"><polygon class="pl-boite-dessus" points="332.5,120 408.8,164 356.8,194 280.6,150"/><polygon class="pl-boite-face" points="280.6,222 356.8,266 356.8,194 280.6,150"/><polygon class="pl-boite-cote" points="408.8,236 356.8,266 356.8,194 408.8,164"/><line x1="285.8" y1="169.2" x2="312.6" y2="184.7" class="pl-tiroir" pathLength="1"/><line x1="285.8" y1="185.4" x2="312.6" y2="200.9" class="pl-tiroir" pathLength="1"/><line x1="285.8" y1="201.6" x2="312.6" y2="217.1" class="pl-tiroir" pathLength="1"/><polygon class="pl-plateau" points="332.5,120 408.8,164 356.8,194 280.6,150"/></g><g class="pl-lumiere"><polygon class="pl-halo" points="45,-76 103.9,-42 77.9,32.2 19.1,-1.8"/><line class="pl-lampe" x1="45" y1="-76" x2="103.9" y2="-42"/><line x1="100.5" y1="-74" x2="74.5" y2="-59" class="pl-bras" pathLength="1"/><polygon class="pl-halo" points="135.1,-24 194,10 168,84.2 109.1,50.2"/><line class="pl-lampe" x1="135.1" y1="-24" x2="194" y2="10"/><line x1="190.5" y1="-22" x2="164.5" y2="-7" class="pl-bras" pathLength="1"/><polygon class="pl-halo" points="225.2,28 284,62 258.1,136.2 199.2,102.2"/><line class="pl-lampe" x1="225.2" y1="28" x2="284" y2="62"/><line x1="280.6" y1="30" x2="254.6" y2="45" class="pl-bras" pathLength="1"/><polygon class="pl-halo" points="315.2,80 374.1,114 348.1,188.2 289.2,154.2"/><line class="pl-lampe" x1="315.2" y1="80" x2="374.1" y2="114"/><line x1="370.6" y1="82" x2="344.7" y2="97" class="pl-bras" pathLength="1"/></g><g class="pl-meuble pl-siege" data-pl="siege"><line class="pl-pied" x1="12.1" y1="63" x2="12.1" y2="107"/><ellipse class="pl-base" cx="12.1" cy="107" rx="20" ry="11"/><path class="pl-dossier" d="M13.4 27.0 q16 -14 32 0 l0 20 q-16 -10 -32 0 z"/><ellipse class="pl-assise" cx="12.1" cy="63" rx="24" ry="13"/></g><g class="pl-meuble pl-siege" data-pl="siege"><line class="pl-pied" x1="102.2" y1="115" x2="102.2" y2="159"/><ellipse class="pl-base" cx="102.2" cy="159" rx="20" ry="11"/><path class="pl-dossier" d="M103.5 79.0 q16 -14 32 0 l0 20 q-16 -10 -32 0 z"/><ellipse class="pl-assise" cx="102.2" cy="115" rx="24" ry="13"/></g><g class="pl-meuble pl-siege" data-pl="siege"><line class="pl-pied" x1="192.3" y1="167" x2="192.3" y2="211"/><ellipse class="pl-base" cx="192.3" cy="211" rx="20" ry="11"/><path class="pl-dossier" d="M193.6 131.0 q16 -14 32 0 l0 20 q-16 -10 -32 0 z"/><ellipse class="pl-assise" cx="192.3" cy="167" rx="24" ry="13"/></g><g class="pl-meuble pl-siege" data-pl="siege"><line class="pl-pied" x1="282.3" y1="219" x2="282.3" y2="263"/><ellipse class="pl-base" cx="282.3" cy="263" rx="20" ry="11"/><path class="pl-dossier" d="M283.6 183.0 q16 -14 32 0 l0 20 q-16 -10 -32 0 z"/><ellipse class="pl-assise" cx="282.3" cy="219" rx="24" ry="13"/></g>
+<g class="pl-reperes"><g class="pl-repere" data-repere><circle cx="164.5" cy="53" r="17"/><text x="164.5" y="53">1</text></g><g class="pl-repere" data-repere><circle cx="204.4" cy="-36" r="17"/><text x="204.4" y="-36">2</text></g><g class="pl-repere" data-repere><circle cx="289.2" cy="65" r="17"/><text x="289.2" y="65">3</text></g><g class="pl-repere" data-repere><circle cx="36.4" cy="77" r="17"/><text x="36.4" y="77">4</text></g></g>
+</svg></div>
+      <div class="moment-feuilles" aria-hidden="true">
+        <div class="feuille feuille-plan">
+          <p class="feuille-titre"><span>PL 03</span><span>Plan 2D</span></p>
+          <figure class="media feuille-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/plan-2d-640.webp" srcset="/assets/images/plan-2d-480.webp 480w, /assets/images/plan-2d-640.webp 640w" sizes="(max-width: 760px) 70vw, 420px" alt="" width="640" height="427" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </div>
+        <div class="feuille feuille-devis">
+          <p class="feuille-titre"><span>Devis</span><span class="tampon">À valider</span></p>
+          <ul><li><span>Plan 2D</span><i></i></li><li><span>Mobilier et établis</span><i></i></li><li><span>Aspiration</span><i></i></li><li><span>Éclairage</span><i></i></li><li><span>Sièges</span><i></i></li><li><span>Pose</span><i></i></li></ul>
+        </div>
+      </div>
+      <figure class="media moment-photo" style="--cadrage:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/labo-pose-mobile-640.webp 640w, /assets/images/labo-pose-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 64vw">
+    <img src="/assets/images/labo-pose-1280.webp" srcset="/assets/images/labo-pose-640.webp 640w, /assets/images/labo-pose-1280.webp 1280w, /assets/images/labo-pose-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 64vw" alt="Laboratoire de prothèse dentaire réalisé, établis et lampes en place" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Un laboratoire réalisé · Laboratoire Denil</figcaption>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="refs" id="references">
+  <div class="refs-tete conteneur">
+    <h2 data-anime="lignes">Quelques références</h2>
+    <p data-anime>Cinq laboratoires de prothèse dentaire aménagés, en photos.</p>
+  </div>
+  <div class="cote refs-cote conteneur" aria-hidden="true" data-effet="cotes-realisations"><span class="cote-trait"></span><span class="cote-texte">5 laboratoires</span></div>
+  <ul class="refs-grille conteneur" data-anime="cascade">
+    <li class="ref ref--0">
+      <a href="/realisations#lg-caraibes" data-libelle="Réalisations" class="ref-lien">
+        <figure class="media ref-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lg-caraibes-1-1600.webp" srcset="/assets/images/lg-caraibes-1-480.webp 480w, /assets/images/lg-caraibes-1-960.webp 960w, /assets/images/lg-caraibes-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="ref-nom"><span class="ref-labo">Laboratoire</span> LG Caraïbes</span>
+      </a>
+    </li><li class="ref ref--1">
+      <a href="/realisations#beaupere" data-libelle="Réalisations" class="ref-lien">
+        <figure class="media ref-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/beaupere-1-1600.webp" srcset="/assets/images/beaupere-1-480.webp 480w, /assets/images/beaupere-1-960.webp 960w, /assets/images/beaupere-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="ref-nom"><span class="ref-labo">Laboratoire</span> Beaupère</span>
+      </a>
+    </li><li class="ref ref--2">
+      <a href="/realisations#grall" data-libelle="Réalisations" class="ref-lien">
+        <figure class="media ref-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grall-1-1600.webp" srcset="/assets/images/grall-1-480.webp 480w, /assets/images/grall-1-960.webp 960w, /assets/images/grall-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="ref-nom"><span class="ref-labo">Laboratoire</span> Grall</span>
+      </a>
+    </li><li class="ref ref--3">
+      <a href="/realisations#iclinic" data-libelle="Réalisations" class="ref-lien">
+        <figure class="media ref-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/iclinic-1-1600.webp" srcset="/assets/images/iclinic-1-480.webp 480w, /assets/images/iclinic-1-960.webp 960w, /assets/images/iclinic-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="ref-nom"><span class="ref-labo">Laboratoire</span> Iclinic</span>
+      </a>
+    </li><li class="ref ref--4">
+      <a href="/realisations#denil" data-libelle="Réalisations" class="ref-lien">
+        <figure class="media ref-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/denil-1-1600.webp" srcset="/assets/images/denil-1-480.webp 480w, /assets/images/denil-1-960.webp 960w, /assets/images/denil-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 25vw" alt="" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="ref-nom"><span class="ref-labo">Laboratoire</span> Denil</span>
+      </a>
+    </li>
+  </ul>
+  <div class="refs-pied conteneur">
+    <p class="refs-credit">Réalisé par Italia Dental</p>
+    <a href="/realisations" class="lien-fleche" data-libelle="Réalisations">Toutes les réalisations</a>
+  </div>
+</section>
+<section class="fabricants" id="fabricants">
+  <div class="conteneur fabricants-grille">
+    <div class="fabricants-tete">
+      <h2 data-anime="lignes">Des fabricants spécialisés</h2>
+      <p data-anime>Labo Perspectives travaille avec des fabricants spécialisés par discipline : un large choix de modèles, à des prix avantageux.</p>
+      <a href="/partenaires" class="lien-fleche" data-libelle="Partenaires">Les partenaires</a>
+    </div>
+    <ul class="fabricants-liste">
+      <li class="fabricant">
+        <span class="fabricant-picto" aria-hidden="true"><svg viewBox='0 0 48 48'><path d='M4 18h40M8 18v24M40 18v24M8 26h14M8 34h14M22 18v24'/><path class='picto-lampe' d='M14 4h20M24 4v8M18 12h12'/></svg></span>
+        <p class="fabricant-role">Établis et mobilier</p>
+        <h3>Dental Art</h3>
+        <p>Mobilier pour les environnements dentaires, depuis 1973.</p>
+      </li><li class="fabricant">
+        <span class="fabricant-picto" aria-hidden="true"><svg viewBox='0 0 48 48'><rect x='6' y='10' width='36' height='32'/><path d='M6 21h36M6 31h36M20 15h8M20 26h8M20 36h8'/></svg></span>
+        <p class="fabricant-role">Mobilier de laboratoire et de cabinet</p>
+        <h3>Rossi Caws</h3>
+        <p>Mobilier aux lignes contemporaines, présent dans plus de 20 pays.</p>
+      </li><li class="fabricant">
+        <span class="fabricant-picto" aria-hidden="true" data-effet="flux-aspiration"><svg viewBox='0 0 48 48'><path d='M6 8h30v30'/><path d='M14 8v16M24 8v16'/><path class='picto-flux' d='M6 8h30v30' pathLength='1'/><rect x='28' y='38' width='16' height='6'/></svg></span>
+        <p class="fabricant-role">Aspiration centralisée</p>
+        <h3>Zubler</h3>
+        <p>Aspirations dimensionnées au nombre d&#39;établis et d&#39;appareils.</p>
+      </li><li class="fabricant">
+        <span class="fabricant-picto" aria-hidden="true" data-effet="siege-pivote"><svg viewBox='0 0 48 48'><g class='picto-siege'><path d='M16 6h16v14H16zM12 24h24M24 24v12M14 42l10-6 10 6'/></g></svg></span>
+        <p class="fabricant-role">Sièges</p>
+        <h3>Dauphin</h3>
+        <p>Sièges et fauteuils professionnels, depuis 1969.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="missions fond-nuit" id="missions">
+  <div class="conteneur missions-grille">
+    <div>
+      <h2 data-anime="lignes">Nos missions</h2>
+      <ol class="missions-liste" data-anime="cascade">
+        <li>Conception et aménagement de votre laboratoire.</li><li>Travail avec vos revendeurs habituels et vos cabinets d&#39;architectes, si vous le souhaitez.</li><li>Détermination de vos besoins à moyen et long terme.</li><li>Estimation du budget.</li><li>Cahier des charges pour la maintenance du matériel, en vue d&#39;une éventuelle mise aux normes ISO 9000.</li>
+      </ol>
+      <a href="/savoir-faire" class="lien-fleche" data-libelle="Savoir-faire">Le savoir-faire</a>
+    </div>
+    <div class="maintenance-carte" data-effet="coches-maintenance">
+      <h3>Contrats de maintenance</h3>
+      <p>Plusieurs contrats, selon le nombre d&#39;appareils de votre laboratoire.</p>
+      <ul class="coches">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6" pathLength="1"/></svg>La prévention des risques liés à la santé.</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6" pathLength="1"/></svg>Le constat des éventuelles pannes ou défauts de fonctionnement.</li>
+      </ul>
+      <a href="/contact?projet=maintenance#etude" class="bouton" data-libelle="Contact">Demander un contrat</a>
+    </div>
+  </div>
+</section>
+<section class="appel" id="contact">
+  <div class="conteneur appel-grille">
+    <div>
+      <h2 class="appel-titre" data-anime="lignes">Parlons de votre laboratoire</h2>
+      <span class="trait-crayon" data-effet="trait-appel" aria-hidden="true"></span>
+      <p data-anime>Création ou rénovation : un spécialiste se déplace pour étudier votre projet.</p>
+      <p class="appel-actions" data-anime>
+        <a href="/contact#etude" class="bouton" data-libelle="Contact">Demander une étude</a>
+        <a class="bouton bouton--contour" href="tel:+33160042263">01 60 04 22 63</a>
+      </p>
+    </div>
+    <dl class="appel-coord" data-anime="cascade">
+      <div><dt>Téléphone</dt><dd><a href="tel:+33160042263">01 60 04 22 63</a></dd></div>
+      <div><dt>Portable</dt><dd><a href="tel:+33613245187">06 13 24 51 87</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:psevin@laboperspectives.fr">psevin@laboperspectives.fr</a></dd></div>
+      <div><dt>Adresse</dt><dd>58, rue Gambetta, 77450 Esbly</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-entete-clair.png" alt="Labo Perspectives" width="122" height="64" loading="lazy">
+      <p>Conception, aménagement et installation de laboratoires de prothèse dentaire depuis 40 ans : étude, plan 3D avec rendu, plan 2D et devis, fabrication et suivi de chantier. Esbly (77).</p>
+    </div>
+    <div>
+      <p><strong>Coordonnées</strong></p>
+      <p>58, rue Gambetta, 77450 Esbly<br><a href="tel:+33160042263">01 60 04 22 63</a> · Portable <a href="tel:+33613245187">06 13 24 51 87</a><br><a href="mailto:psevin@laboperspectives.fr">psevin@laboperspectives.fr</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire">Savoir-faire</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/partenaires" data-libelle="Partenaires">Partenaires</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>Maquette de travail : les informations marquées « à compléter » seront fournies par Labo Perspectives.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33160042263">Appeler</a>
+  <a class="bouton" href="/contact#etude" data-libelle="Contact">Demander une étude</a>
+</div>
+</body>
+</html>

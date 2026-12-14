@@ -1,0 +1,496 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "services-b2b"
+ ],
+ "metier": "agencement mobilier laboratoire dentaire",
+ "besoin": [],
+ "ton": [
+  "sobre"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "laboperspectives-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "pierre-becq-lanterne-maquette",
+   "client": "antiquaire à Metz (mobilier et objets d'art du XVIe au XXe siècle, expertise, achat de successions)",
+   "metier": "antiquaire",
+   "pourquoi": "Antiquaire : bois sombre et or, Bodoni italique, objets mis en scène.",
+   "proche": [
+    "même métier"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 89,
+   "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app",
+   "moment": {
+    "nom": "La bougie sur la boiserie",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur promène une lumière de bougie sur une boiserie laquée : la pendule Empire sort de l'ombre avec son étiquette.",
+    "comprend": "Il comprend qu'il entre chez un antiquaire, où chaque pièce se découvre à la lueur, comme en boutique.",
+    "ensuite": "Il peut ensuite passer à la salle des coups de cœur.",
+    "mecanique": "lumière WebGL (OGL) qui vacille et suit le pointeur, objets détourés, repli en image fixe ; module lumiere-au-pointeur",
+    "images": [
+     "moments/pierre-becq-lanterne-maquette/haut-1.jpg",
+     "moments/pierre-becq-lanterne-maquette/haut-2.jpg"
+    ],
+    "fiche": "sections/pierre-becq-lanterne-maquette/haut.json",
+    "video": "medias/pierre-becq-lanterne-maquette/haut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "pierre-becq-lanterne-maquette/haut",
+     "note_section": 5,
+     "titre": "Flamme sur la boiserie",
+     "capture": "medias/pierre-becq-lanterne-maquette/haut-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/haut-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/haut.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "produits",
+     "id": "pierre-becq-lanterne-maquette/coups-de-coeur",
+     "note_section": 5,
+     "titre": "Salle des coups de cœur",
+     "capture": "medias/pierre-becq-lanterne-maquette/coups-de-coeur-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/coups-de-coeur-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/coups-de-coeur.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app"
+    },
+    {
+     "page": "expertise",
+     "role": "ouverture",
+     "id": "pierre-becq-lanterne-maquette/expertise-entree",
+     "note_section": 4,
+     "titre": "Loupe d'expert sur le bureau",
+     "capture": "medias/pierre-becq-lanterne-maquette/expertise-entree-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/expertise-entree-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/expertise-entree.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app/expertise"
+    },
+    {
+     "page": "galerie",
+     "role": "produits",
+     "id": "pierre-becq-lanterne-maquette/galerie-galerie-bloc",
+     "note_section": 4,
+     "titre": "Vitrine filtrable",
+     "capture": "medias/pierre-becq-lanterne-maquette/galerie-galerie-bloc-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/galerie-galerie-bloc-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/galerie-galerie-bloc.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app/galerie"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "produits",
+     "id": "pierre-becq-lanterne-maquette/coups-de-coeur",
+     "note_section": 5,
+     "titre": "Salle des coups de cœur",
+     "capture": "medias/pierre-becq-lanterne-maquette/coups-de-coeur-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/coups-de-coeur-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/coups-de-coeur.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/pierre-becq-lanterne-maquette/haut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/pierre-becq-lanterne-maquette/haut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "expertise",
+     "role": "ouverture",
+     "id": "pierre-becq-lanterne-maquette/expertise-entree",
+     "note_section": 4,
+     "titre": "Loupe d'expert sur le bureau",
+     "capture": "medias/pierre-becq-lanterne-maquette/expertise-entree-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/expertise-entree-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/expertise-entree.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app/expertise"
+    },
+    {
+     "page": "galerie",
+     "role": "produits",
+     "id": "pierre-becq-lanterne-maquette/galerie-galerie-bloc",
+     "note_section": 4,
+     "titre": "Vitrine filtrable",
+     "capture": "medias/pierre-becq-lanterne-maquette/galerie-galerie-bloc-p1440.jpg",
+     "video": "medias/pierre-becq-lanterne-maquette/galerie-galerie-bloc-p720.mp4",
+     "fiche": "sections/pierre-becq-lanterne-maquette/galerie-galerie-bloc.json",
+     "en_ligne": "https://pierre-becq-lanterne-maquette.vercel.app/galerie"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "nolanis-maquette",
+   "client": "Agence de communication visuelle à Strasbourg : print et web, espaces publicitaires, publipostage, photo et vidéo, objets publicitaires, sauvegarde en ligne, formation photo",
+   "metier": "agence de communication visuelle",
+   "pourquoi": "Agence de communication : beige, éventail de couleurs, cartes nettes, sommaire des métiers.",
+   "proche": [
+    "même activité"
+   ],
+   "lumiere": "clair",
+   "note_maquette": 86,
+   "en_ligne": "https://nolanis-maquette.vercel.app",
+   "moment": {
+    "nom": "Le repère de calage",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur fait tourner le repère de calage de l'imprimeur : plus il tourne vite, plus la photo se décale en quatre couleurs, puis tout se cale.",
+    "comprend": "Il comprend le métier d'une agence qui imprime : quatre passages d'encre à caler au trait près.",
+    "ensuite": "Il peut ensuite demander son devis.",
+    "mecanique": "objet à faire tourner avec élan (souris, doigt, clavier), décalage des quatre couches en WebGL ; module objet-a-faire-tourner",
+    "images": [
+     "moments/nolanis-maquette/debut-1.jpg",
+     "moments/nolanis-maquette/debut-2.jpg"
+    ],
+    "fiche": "sections/nolanis-maquette/debut.json",
+    "video": "medias/nolanis-maquette/debut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "nolanis-maquette/debut",
+     "note_section": 5,
+     "titre": "Votre agence de communication visuelle à Strasbourg",
+     "capture": "medias/nolanis-maquette/debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/nolanis-maquette/debut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/nolanis-maquette/debut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "chateau-haut-piquat-maquette",
+   "client": "château viticole en Lussac Saint-Émilion : vins, boutique en ligne, visites et événements, site bilingue",
+   "metier": "château viticole, vigneron",
+   "pourquoi": "Château viticole : calcaire et argile, Fraunces, bouteilles sur blocs de pierre, coupe géologique, boutique filtrable.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 86,
+   "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app",
+   "moment": {
+    "nom": "Sous la vigne, le calcaire",
+    "famille": "derriere-dessous",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur descend en défilant le long d'une coupe du sol, du feuillage de la vigne aux couches de calcaire.",
+    "comprend": "Il comprend le terroir par ce qu'on ne voit pas : 39 à 79 m de calcaire à astéries, cotes de profondeur à l'appui.",
+    "ensuite": "Il peut ensuite visiter la cave et la boutique.",
+    "mecanique": "longue coupe épinglée, rendu WebGL, cotes qui défilent",
+    "images": [
+     "moments/chateau-haut-piquat-maquette/terroir-1.jpg",
+     "moments/chateau-haut-piquat-maquette/terroir-2.jpg"
+    ],
+    "fiche": "sections/chateau-haut-piquat-maquette/terroir.json",
+    "video": "medias/chateau-haut-piquat-maquette/terroir-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/hero",
+     "note_section": 4,
+     "titre": "Château Haut-Piquat",
+     "capture": "medias/chateau-haut-piquat-maquette/hero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/hero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/hero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "chateau-haut-piquat-maquette/terroir",
+     "note_section": 5,
+     "titre": "Sous la vigne, le calcaireBeneath the vines, limestone",
+     "capture": "medias/chateau-haut-piquat-maquette/terroir-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/terroir-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/terroir.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app"
+    },
+    {
+     "page": "oenotourisme",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/oenotourisme-ohero",
+     "note_section": 5,
+     "titre": "Passer l’archeThrough the arch",
+     "capture": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/oenotourisme-ohero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/oenotourisme"
+    },
+    {
+     "page": "vins",
+     "role": "produits",
+     "id": "chateau-haut-piquat-maquette/vins-cave",
+     "note_section": 5,
+     "titre": "Le tour de la caveA tour of the cellar",
+     "capture": "medias/chateau-haut-piquat-maquette/vins-cave-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/vins-cave-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/vins-cave.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/vins"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/hero",
+     "note_section": 4,
+     "titre": "Château Haut-Piquat",
+     "capture": "medias/chateau-haut-piquat-maquette/hero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/hero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/hero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/chateau-haut-piquat-maquette/terroir-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/chateau-haut-piquat-maquette/terroir-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "oenotourisme",
+     "role": "ouverture",
+     "id": "chateau-haut-piquat-maquette/oenotourisme-ohero",
+     "note_section": 5,
+     "titre": "Passer l’archeThrough the arch",
+     "capture": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/oenotourisme-ohero-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/oenotourisme-ohero.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/oenotourisme"
+    },
+    {
+     "page": "vins",
+     "role": "produits",
+     "id": "chateau-haut-piquat-maquette/vins-cave",
+     "note_section": 5,
+     "titre": "Le tour de la caveA tour of the cellar",
+     "capture": "medias/chateau-haut-piquat-maquette/vins-cave-p1440.jpg",
+     "video": "medias/chateau-haut-piquat-maquette/vins-cave-p720.mp4",
+     "fiche": "sections/chateau-haut-piquat-maquette/vins-cave.json",
+     "en_ligne": "https://chateau-haut-piquat-maquette.vercel.app/vins"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "meteofr-maquette",
+   "client": "service de météo indépendant par commune avec application Android (prévisions, radar, vigilance)",
+   "metier": "service météo",
+   "pourquoi": "Météo : bleu ciel, données en grand, cartes et courbes.",
+   "proche": [
+    "activité proche"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 83,
+   "en_ligne": "https://meteofr-maquette.vercel.app",
+   "moment": {
+    "nom": "Les 24 prochaines heures",
+    "famille": "temps-qui-passe",
+    "famille_2": null,
+    "forme": "defilement-et-main",
+    "voit": "Le visiteur fait passer vingt-quatre heures en défilant : le ciel va du jour à la nuit, et la courbe des températures se parcourt au doigt.",
+    "comprend": "Il comprend le temps qu'il fera heure par heure, sans lire un tableau.",
+    "ensuite": "Il peut ensuite chercher sa commune ou voir les seize jours.",
+    "mecanique": "section épinglée, ciel dont l'ambiance change, courbe SVG à explorer",
+    "images": [
+     "moments/meteofr-maquette/heures-1.jpg",
+     "moments/meteofr-maquette/heures-2.jpg"
+    ],
+    "fiche": "sections/meteofr-maquette/heures.json",
+    "video": "medias/meteofr-maquette/heures-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "meteofr-maquette/ciel",
+     "note_section": 5,
+     "titre": "Le ciel de votre commune, en direct.",
+     "capture": "medias/meteofr-maquette/ciel-p1440.jpg",
+     "video": "medias/meteofr-maquette/ciel-p720.mp4",
+     "fiche": "sections/meteofr-maquette/ciel.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "outil-interactif",
+     "id": "meteofr-maquette/heures",
+     "note_section": 5,
+     "titre": "Les 24 prochaines heures, en accéléré",
+     "capture": "medias/meteofr-maquette/heures-p1440.jpg",
+     "video": "medias/meteofr-maquette/heures-p720.mp4",
+     "fiche": "sections/meteofr-maquette/heures.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "page": "commune",
+     "role": "ouverture",
+     "id": "meteofr-maquette/commune-debut",
+     "note_section": 5,
+     "titre": "Paris",
+     "capture": "medias/meteofr-maquette/commune-debut-p1440.jpg",
+     "video": "medias/meteofr-maquette/commune-debut-p720.mp4",
+     "fiche": "sections/meteofr-maquette/commune-debut.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/commune"
+    },
+    {
+     "page": "application",
+     "role": "offre",
+     "id": "meteofr-maquette/application-fonctions",
+     "note_section": 4,
+     "titre": "Tout ce que fait l'appli",
+     "capture": "medias/meteofr-maquette/application-fonctions-p1440.jpg",
+     "video": "medias/meteofr-maquette/application-fonctions-p720.mp4",
+     "fiche": "sections/meteofr-maquette/application-fonctions.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/application"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "meteofr-maquette/ciel",
+     "note_section": 5,
+     "titre": "Le ciel de votre commune, en direct.",
+     "capture": "medias/meteofr-maquette/ciel-p1440.jpg",
+     "video": "medias/meteofr-maquette/ciel-p720.mp4",
+     "fiche": "sections/meteofr-maquette/ciel.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/meteofr-maquette/heures-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/meteofr-maquette/heures-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "commune",
+     "role": "ouverture",
+     "id": "meteofr-maquette/commune-debut",
+     "note_section": 5,
+     "titre": "Paris",
+     "capture": "medias/meteofr-maquette/commune-debut-p1440.jpg",
+     "video": "medias/meteofr-maquette/commune-debut-p720.mp4",
+     "fiche": "sections/meteofr-maquette/commune-debut.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/commune"
+    },
+    {
+     "page": "application",
+     "role": "offre",
+     "id": "meteofr-maquette/application-fonctions",
+     "note_section": 4,
+     "titre": "Tout ce que fait l'appli",
+     "capture": "medias/meteofr-maquette/application-fonctions-p1440.jpg",
+     "video": "medias/meteofr-maquette/application-fonctions-p720.mp4",
+     "fiche": "sections/meteofr-maquette/application-fonctions.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/application"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Savoir-faire : étude, plan 3D, devis et maintenance · Labo Perspectives</title>
+<meta name="description" content="40 ans d&#39;aménagement de laboratoires : étude préalable, plan 3D avec rendu, plan 2D et devis, fabrication, suivi de chantier et contrats de maintenance.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://laboperspectives-maquette.vercel.app/savoir-faire">
+<style>:root{--fond:#EEF2F4;--texte:#12304D;--voile-fond:#12304D;--ouverture-fond:#EEF2F4;--menu-fond:#12304D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/zilla-slab-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/onest-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Zilla Slab';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Onest';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Zilla Secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Onest Secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEF2F4">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Labo Perspectives">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Savoir-faire : étude, plan 3D, devis et maintenance · Labo Perspectives">
+<meta property="og:description" content="40 ans d&#39;aménagement de laboratoires : étude préalable, plan 3D avec rendu, plan 2D et devis, fabrication, suivi de chantier et contrats de maintenance.">
+<meta property="og:url" content="https://laboperspectives-maquette.vercel.app/savoir-faire">
+<meta property="og:image" content="https://laboperspectives-maquette.vercel.app/assets/partage/savoir-faire-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le savoir-faire de Labo Perspectives">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Labo Perspectives","description":"Conception, aménagement et installation de mobilier pour laboratoires, principalement de prothèse dentaire.","address":{"@type":"PostalAddress","streetAddress":"58, rue Gambetta","postalCode":"77450","addressLocality":"Esbly","addressCountry":"FR"},"telephone":"+33160042263","email":"psevin@laboperspectives.fr","url":"https://www.laboperspectives.fr"}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-entete-clair.png" alt="" width="122" height="64"><span data-voile-libelle>Savoir-faire</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-plein.png" alt="" width="749" height="392" data-ouverture-objet>
+    <span class="ouverture-trait"><i></i></span>
+  <p class="ouverture-ligne">Laboratoires dentaires · 40 ans</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Labo Perspectives" data-libelle="Accueil">
+      <img src="/assets/images/logo-entete.png" alt="" width="84" height="44">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/savoir-faire" data-libelle="Savoir-faire" aria-current="page">Savoir-faire</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/partenaires" data-libelle="Partenaires">Partenaires</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#etude" data-libelle="Contact">Demander une étude</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/savoir-faire" class="menu-lien" data-libelle="Savoir-faire" aria-current="page">Savoir-faire</a></li><li style="--i:2"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:3"><a href="/partenaires" class="menu-lien" data-libelle="Partenaires">Partenaires</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33160042263">Appeler 01 60 04 22 63</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="sf-tete" id="debut">
+  <div class="sf-tete-haut conteneur">
+    <div>
+      <p class="surtitre" data-anime>Savoir-faire</p>
+      <h1 class="sf-titre" data-anime="lignes">Voir le labo avant de le fabriquer</h1>
+      <p class="sf-intro masque-ecran-bas" data-anime>Labo Perspectives conçoit, aménage et installe des laboratoires de prothèse dentaire, et aussi des laboratoires d&#39;audioprothèse, de biologie et des laboratoires industriels.</p>
+      <p data-anime><a href="/contact#etude" class="bouton" data-libelle="Contact" data-action-principale>Demander une étude</a></p>
+    </div>
+    <p class="sf-chiffre" data-effet="compteur-40"><span class="sf-nombre"><span data-compteur="40">40</span><small>ans</small></span><span class="sf-chiffre-texte" data-info-cle>d&#39;expérience, principalement dans le dentaire</span></p>
+  </div>
+  <figure class="media sf-bandeau" data-grok data-prioritaire data-iris-centre data-fx="parallaxe" data-fx-force="8" style="--cadrage:62% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/trace-calque-mobile-640.webp 640w, /assets/images/grok/trace-calque-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/trace-calque-1280.webp" srcset="/assets/images/grok/trace-calque-640.webp 640w, /assets/images/grok/trace-calque-1280.webp 1280w, /assets/images/grok/trace-calque-1920.webp 1920w" sizes="100vw" alt="Main qui trace une ligne au tire-ligne sur un calque" width="1280" height="720" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="sf-societe conteneur" id="societe">
+  <div>
+    <h2 data-anime="lignes">Un interlocuteur, du relevé à la pose</h2>
+    <p data-anime>Pour une création ou une rénovation, un spécialiste se déplace dans votre laboratoire. Il étudie vos besoins, dessine les plans et suit le chantier.</p>
+    <p data-anime>Mobilier, éclairage et aspirations viennent de fabricants spécialisés par discipline, à des prix avantageux.</p>
+  </div>
+  <figure class="media sf-societe-media" data-grok data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/geste-ceramique-1168.webp" srcset="/assets/images/grok/geste-ceramique-480.webp 480w, /assets/images/grok/geste-ceramique-640.webp 640w, /assets/images/grok/geste-ceramique-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 40vw" alt="Mains d&#39;un prothésiste dentaire qui monte la céramique au pinceau sous la lampe" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+</section>
+<section class="sf-methode fond-blanc" id="methode">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Quatre temps, une validation</h2>
+    <p class="sf-methode-texte" data-anime>Rien n&#39;est fabriqué avant que vous ayez vu et validé votre laboratoire.</p>
+    <div class="frise" data-effet="frise-methode">
+      <span class="frise-ligne" aria-hidden="true"></span>
+      <ol class="frise-liste"><li class="frise-etape"><span class="frise-num">PL 01</span><h3>Plan 3D avec rendu</h3><p>Une projection réaliste de votre laboratoire pour concrétiser vos idées, vos envies et vos besoins.</p></li><li class="frise-etape"><span class="frise-num">PL 02</span><h3>Validation</h3><p>Vous vérifiez sur le rendu que le projet correspond à vos attentes.</p></li><li class="frise-etape"><span class="frise-num">PL 03</span><h3>Plan 2D et devis</h3><p>Vous recevez le plan 2D avec le devis.</p></li><li class="frise-etape"><span class="frise-num">PL 04</span><h3>Fabrication</h3><p>Une fois le projet validé, la fabrication démarre ; le chantier est suivi jusqu&#39;à la pose.</p></li></ol>
+    </div>
+    <h3 class="sf-docs-titre" data-anime>Des rendus 3D réalisés pour nos clients</h3>
+    <ul class="sf-docs" data-anime="cascade">
+      <li><figure class="media sf-doc" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/rendu-3d-1168.webp" srcset="/assets/images/rendu-3d-480.webp 480w, /assets/images/rendu-3d-640.webp 640w, /assets/images/rendu-3d-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 25vw" alt="Rendu 3D d&#39;un projet de laboratoire" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Plan 3D avec rendu</p></li><li><figure class="media sf-doc" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/rendu-poste-640.webp" srcset="/assets/images/rendu-poste-480.webp 480w, /assets/images/rendu-poste-640.webp 640w" sizes="(max-width: 760px) 50vw, 25vw" alt="Dessin du laboratoire qui se construit : pièce, établis, aspiration, lampes et sièges" width="640" height="480" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Rendu d&#39;un poste double</p></li><li><figure class="media sf-doc" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/plan-2d-640.webp" srcset="/assets/images/plan-2d-480.webp 480w, /assets/images/plan-2d-640.webp 640w" sizes="(max-width: 760px) 50vw, 25vw" alt="Plan 2D d&#39;un laboratoire avec ses meubles" width="640" height="427" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Plan 2D remis avec le devis</p></li><li><figure class="media sf-doc" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/elevation-poste-640.webp" srcset="/assets/images/elevation-poste-480.webp 480w, /assets/images/elevation-poste-640.webp 640w" sizes="(max-width: 760px) 50vw, 25vw" alt="Plan d&#39;élévation d&#39;un poste double" width="640" height="426" loading="lazy" decoding="async">
+  </picture>
+</figure><p>Élévation d&#39;un poste</p></li>
+    </ul>
+  </div>
+</section>
+<section class="sf-missions conteneur" id="missions">
+  <h2 data-anime="lignes">Nos missions</h2>
+  <ol class="sf-missions-liste" data-anime="cascade">
+    <li><span class="sf-m-num">01</span><p>Conception et aménagement de votre laboratoire.</p></li><li><span class="sf-m-num">02</span><p>Travail avec vos revendeurs habituels et vos cabinets d&#39;architectes, si vous le souhaitez.</p></li><li><span class="sf-m-num">03</span><p>Détermination de vos besoins à moyen et long terme.</p></li><li><span class="sf-m-num">04</span><p>Estimation du budget.</p></li><li><span class="sf-m-num">05</span><p>Cahier des charges pour la maintenance du matériel, en vue d&#39;une éventuelle mise aux normes ISO 9000.</p></li>
+  </ol>
+</section>
+<section class="sf-maintenance fond-nuit" id="maintenance">
+  <figure class="media sf-maintenance-media" data-grok data-fx="parallaxe" style="--cadrage:70% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/poussiere-lumiere-mobile-640.webp 640w, /assets/images/grok/poussiere-lumiere-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/poussiere-lumiere-1280.webp" srcset="/assets/images/grok/poussiere-lumiere-640.webp 640w, /assets/images/grok/poussiere-lumiere-1280.webp 1280w, /assets/images/grok/poussiere-lumiere-1920.webp 1920w" sizes="100vw" alt="Fine poussière blanche suspendue dans un rayon de lumière" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur sf-maintenance-contenu">
+    <div class="sf-maintenance-texte">
+      <h2 data-anime="lignes">Contrats de maintenance</h2>
+      <p data-anime>Labo Perspectives propose plusieurs contrats de maintenance, selon le nombre d&#39;appareils de votre laboratoire.</p>
+      <div class="maintenance-carte" data-effet="coches-maintenance">
+        <h3>Ce que le contrat comprend</h3>
+        <ul class="coches">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6" pathLength="1"/></svg>La prévention des risques liés à la santé.</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6" pathLength="1"/></svg>Le constat des éventuelles pannes ou défauts de fonctionnement.</li>
+        </ul>
+        <a href="/contact?projet=maintenance#etude" class="bouton" data-libelle="Contact">Demander un contrat</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bande-appel" id="contact">
+  <div class="conteneur bande-appel-grille">
+    <h2 data-anime="lignes">Un projet de laboratoire ?</h2>
+    <p data-anime><a href="/contact#etude" class="bouton" data-libelle="Contact">Demander une étude</a> <a class="bouton bouton--contour" href="tel:+33160042263">01 60 04 22 63</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-entete-clair.png" alt="Labo Perspectives" width="122" height="64" loading="lazy">
+      <p>Conception, aménagement et installation de laboratoires de prothèse dentaire depuis 40 ans : étude, plan 3D avec rendu, plan 2D et devis, fabrication et suivi de chantier. Esbly (77).</p>
+    </div>
+    <div>
+      <p><strong>Coordonnées</strong></p>
+      <p>58, rue Gambetta, 77450 Esbly<br><a href="tel:+33160042263">01 60 04 22 63</a> · Portable <a href="tel:+33613245187">06 13 24 51 87</a><br><a href="mailto:psevin@laboperspectives.fr">psevin@laboperspectives.fr</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire" aria-current="page">Savoir-faire</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/partenaires" data-libelle="Partenaires">Partenaires</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>Maquette de travail : les informations marquées « à compléter » seront fournies par Labo Perspectives.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33160042263">Appeler</a>
+  <a class="bouton" href="/contact#etude" data-libelle="Contact">Demander une étude</a>
+</div>
+</body>
+</html>

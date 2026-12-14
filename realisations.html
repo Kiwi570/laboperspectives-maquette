@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réalisations : cinq laboratoires de prothèse · Labo Perspectives</title>
+<meta name="description" content="Laboratoires LG Caraïbes, Grall, Beaupère, Iclinic et Denil : les références de Labo Perspectives en photos.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://laboperspectives-maquette.vercel.app/realisations">
+<style>:root{--fond:#EEF2F4;--texte:#12304D;--voile-fond:#12304D;--ouverture-fond:#EEF2F4;--menu-fond:#12304D}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/zilla-slab-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/onest-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Zilla Slab';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Onest';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Zilla Secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Onest Secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EEF2F4">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Labo Perspectives">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réalisations : cinq laboratoires de prothèse · Labo Perspectives">
+<meta property="og:description" content="Laboratoires LG Caraïbes, Grall, Beaupère, Iclinic et Denil : les références de Labo Perspectives en photos.">
+<meta property="og:url" content="https://laboperspectives-maquette.vercel.app/realisations">
+<meta property="og:image" content="https://laboperspectives-maquette.vercel.app/assets/partage/realisations-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Réalisations de Labo Perspectives">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Labo Perspectives","description":"Conception, aménagement et installation de mobilier pour laboratoires, principalement de prothèse dentaire.","address":{"@type":"PostalAddress","streetAddress":"58, rue Gambetta","postalCode":"77450","addressLocality":"Esbly","addressCountry":"FR"},"telephone":"+33160042263","email":"psevin@laboperspectives.fr","url":"https://www.laboperspectives.fr"}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-entete-clair.png" alt="" width="122" height="64"><span data-voile-libelle>Réalisations</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-plein.png" alt="" width="749" height="392" data-ouverture-objet>
+    <span class="ouverture-trait"><i></i></span>
+  <p class="ouverture-ligne">Laboratoires dentaires · 40 ans</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Labo Perspectives" data-libelle="Accueil">
+      <img src="/assets/images/logo-entete.png" alt="" width="84" height="44">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/savoir-faire" data-libelle="Savoir-faire">Savoir-faire</a></li><li><a href="/realisations" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li><a href="/partenaires" data-libelle="Partenaires">Partenaires</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#etude" data-libelle="Contact">Demander une étude</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/savoir-faire" class="menu-lien" data-libelle="Savoir-faire">Savoir-faire</a></li><li style="--i:2"><a href="/realisations" class="menu-lien" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li style="--i:3"><a href="/partenaires" class="menu-lien" data-libelle="Partenaires">Partenaires</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33160042263">Appeler 01 60 04 22 63</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="re-tete" id="debut">
+  <div class="re-tete-texte">
+    <p class="surtitre" data-anime>Réalisations</p>
+    <h1 class="re-titre"><span class="re-chiffre" data-anime>5</span><span class="re-titre-mots" data-anime="lignes">laboratoires de prothèse dentaire</span></h1>
+    <p data-anime data-info-cle>Quelques-unes de nos références, en photos. Touchez une photo pour l&#39;agrandir.</p>
+    <p data-anime><a href="/contact#etude" class="bouton" data-libelle="Contact" data-action-principale>Demander une étude</a></p>
+  </div>
+  <ul class="mosaique" data-effet="mosaique" data-iris-centre>
+    <li class="mosaique-0"><a href="#lg-caraibes" data-sans-transition><figure class="media mosaique-media" data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lg-caraibes-1-1600.webp" srcset="/assets/images/lg-caraibes-1-480.webp 480w, /assets/images/lg-caraibes-1-960.webp 960w, /assets/images/lg-caraibes-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 28vw" alt="Laboratoire LG Caraïbes" width="1600" height="1066" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure><span>LG Caraïbes</span></a></li><li class="mosaique-1"><a href="#beaupere" data-sans-transition><figure class="media mosaique-media" data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/beaupere-1-1600.webp" srcset="/assets/images/beaupere-1-480.webp 480w, /assets/images/beaupere-1-960.webp 960w, /assets/images/beaupere-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 28vw" alt="Laboratoire Beaupère" width="1600" height="1066" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure><span>Beaupère</span></a></li><li class="mosaique-2"><a href="#grall" data-sans-transition><figure class="media mosaique-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grall-1-1600.webp" srcset="/assets/images/grall-1-480.webp 480w, /assets/images/grall-1-960.webp 960w, /assets/images/grall-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 28vw" alt="Laboratoire Grall" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure><span>Grall</span></a></li><li class="mosaique-3"><a href="#iclinic" data-sans-transition><figure class="media mosaique-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/iclinic-1-1600.webp" srcset="/assets/images/iclinic-1-480.webp 480w, /assets/images/iclinic-1-960.webp 960w, /assets/images/iclinic-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 28vw" alt="Laboratoire Iclinic" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure><span>Iclinic</span></a></li><li class="mosaique-4"><a href="#denil" data-sans-transition><figure class="media mosaique-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/denil-1-1600.webp" srcset="/assets/images/denil-1-480.webp 480w, /assets/images/denil-1-960.webp 960w, /assets/images/denil-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 28vw" alt="Laboratoire Denil" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure><span>Denil</span></a></li>
+  </ul>
+</section>
+<section class="labo" id="lg-caraibes">
+  <div class="conteneur labo-grille">
+    <header class="labo-tete">
+      <p class="labo-num">01 / 05</p>
+      <p class="labo-sur">Laboratoire</p>
+      <h2 data-anime="lignes">LG Caraïbes</h2>
+      <p class="labo-credit">Réalisé par Italia Dental · 3 photos</p>
+    </header>
+    <ul class="labo-photos">
+      <li class="labo-photo labo-photo--0" id="lg-caraibes-1">
+        <button type="button" class="labo-ouvrir" data-visionneuse="lg-caraibes-1" aria-label="Agrandir la photo : Laboratoire LG Caraïbes : îlot de postes et sièges gris">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lg-caraibes-1-1600.webp" srcset="/assets/images/lg-caraibes-1-480.webp 480w, /assets/images/lg-caraibes-1-960.webp 960w, /assets/images/lg-caraibes-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 60vw" alt="Laboratoire LG Caraïbes : îlot de postes et sièges gris" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="labo-photo labo-photo--1" id="lg-caraibes-2">
+        <button type="button" class="labo-ouvrir" data-visionneuse="lg-caraibes-2" aria-label="Agrandir la photo : Laboratoire LG Caraïbes : îlot de postes face à face">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lg-caraibes-2-1600.webp" srcset="/assets/images/lg-caraibes-2-480.webp 480w, /assets/images/lg-caraibes-2-960.webp 960w, /assets/images/lg-caraibes-2-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Laboratoire LG Caraïbes : îlot de postes face à face" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="labo-photo labo-photo--2" id="lg-caraibes-3">
+        <button type="button" class="labo-ouvrir" data-visionneuse="lg-caraibes-3" aria-label="Agrandir la photo : Laboratoire LG Caraïbes : poste équipé">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lg-caraibes-3-1600.webp" srcset="/assets/images/lg-caraibes-3-480.webp 480w, /assets/images/lg-caraibes-3-960.webp 960w, /assets/images/lg-caraibes-3-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Laboratoire LG Caraïbes : poste équipé" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="labo labo--inverse" id="beaupere">
+  <div class="conteneur labo-grille">
+    <header class="labo-tete">
+      <p class="labo-num">02 / 05</p>
+      <p class="labo-sur">Laboratoire</p>
+      <h2 data-anime="lignes">Beaupère</h2>
+      <p class="labo-credit">Réalisé par Italia Dental · 3 photos</p>
+    </header>
+    <ul class="labo-photos">
+      <li class="labo-photo labo-photo--0" id="beaupere-1">
+        <button type="button" class="labo-ouvrir" data-visionneuse="beaupere-1" aria-label="Agrandir la photo : Laboratoire Beaupère : établis en courbe sous les lampes">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/beaupere-1-1600.webp" srcset="/assets/images/beaupere-1-480.webp 480w, /assets/images/beaupere-1-960.webp 960w, /assets/images/beaupere-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 60vw" alt="Laboratoire Beaupère : établis en courbe sous les lampes" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="labo-photo labo-photo--1" id="beaupere-2">
+        <button type="button" class="labo-ouvrir" data-visionneuse="beaupere-2" aria-label="Agrandir la photo : Laboratoire Beaupère : postes en enfilade">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/beaupere-2-1600.webp" srcset="/assets/images/beaupere-2-480.webp 480w, /assets/images/beaupere-2-960.webp 960w, /assets/images/beaupere-2-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Laboratoire Beaupère : postes en enfilade" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="labo-photo labo-photo--2" id="beaupere-3">
+        <button type="button" class="labo-ouvrir" data-visionneuse="beaupere-3" aria-label="Agrandir la photo : Laboratoire Beaupère : la salle céramique">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/beaupere-3-1600.webp" srcset="/assets/images/beaupere-3-480.webp 480w, /assets/images/beaupere-3-960.webp 960w, /assets/images/beaupere-3-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Laboratoire Beaupère : la salle céramique" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="labo labo--trio" id="grall">
+  <div class="conteneur labo-grille">
+    <header class="labo-tete">
+      <p class="labo-num">03 / 05</p>
+      <p class="labo-sur">Laboratoire</p>
+      <h2 data-anime="lignes">Grall</h2>
+      <p class="labo-credit">Réalisé par Italia Dental · 3 photos</p>
+    </header>
+    <ul class="labo-photos">
+      <li class="labo-photo labo-photo--0" id="grall-1">
+        <button type="button" class="labo-ouvrir" data-visionneuse="grall-1" aria-label="Agrandir la photo : Laboratoire Grall : établis le long des fenêtres, lampes au-dessus">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grall-1-1600.webp" srcset="/assets/images/grall-1-480.webp 480w, /assets/images/grall-1-960.webp 960w, /assets/images/grall-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 60vw" alt="Laboratoire Grall : établis le long des fenêtres, lampes au-dessus" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="labo-photo labo-photo--1" id="grall-2">
+        <button type="button" class="labo-ouvrir" data-visionneuse="grall-2" aria-label="Agrandir la photo : Laboratoire Grall : retour d&#39;établi et étagères">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grall-2-1600.webp" srcset="/assets/images/grall-2-480.webp 480w, /assets/images/grall-2-960.webp 960w, /assets/images/grall-2-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Laboratoire Grall : retour d&#39;établi et étagères" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="labo-photo labo-photo--2" id="grall-3">
+        <button type="button" class="labo-ouvrir" data-visionneuse="grall-3" aria-label="Agrandir la photo : Laboratoire Grall : postes et rangements">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grall-3-1600.webp" srcset="/assets/images/grall-3-480.webp 480w, /assets/images/grall-3-960.webp 960w, /assets/images/grall-3-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Laboratoire Grall : postes et rangements" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="labo labo--inverse labo--trio" id="iclinic">
+  <div class="conteneur labo-grille">
+    <header class="labo-tete">
+      <p class="labo-num">04 / 05</p>
+      <p class="labo-sur">Laboratoire</p>
+      <h2 data-anime="lignes">Iclinic</h2>
+      <p class="labo-credit">Réalisé par Italia Dental · 3 photos</p>
+    </header>
+    <ul class="labo-photos">
+      <li class="labo-photo labo-photo--0" id="iclinic-1">
+        <button type="button" class="labo-ouvrir" data-visionneuse="iclinic-1" aria-label="Agrandir la photo : Laboratoire Iclinic : salle de travail en U, mobilier gris">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/iclinic-1-1600.webp" srcset="/assets/images/iclinic-1-480.webp 480w, /assets/images/iclinic-1-960.webp 960w, /assets/images/iclinic-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 60vw" alt="Laboratoire Iclinic : salle de travail en U, mobilier gris" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="labo-photo labo-photo--1" id="iclinic-2">
+        <button type="button" class="labo-ouvrir" data-visionneuse="iclinic-2" aria-label="Agrandir la photo : Laboratoire Iclinic : postes et sièges">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/iclinic-2-1600.webp" srcset="/assets/images/iclinic-2-480.webp 480w, /assets/images/iclinic-2-960.webp 960w, /assets/images/iclinic-2-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Laboratoire Iclinic : postes et sièges" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="labo-photo labo-photo--2" id="iclinic-3">
+        <button type="button" class="labo-ouvrir" data-visionneuse="iclinic-3" aria-label="Agrandir la photo : Laboratoire Iclinic : poste équipé">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/iclinic-3-1600.webp" srcset="/assets/images/iclinic-3-480.webp 480w, /assets/images/iclinic-3-960.webp 960w, /assets/images/iclinic-3-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Laboratoire Iclinic : poste équipé" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="labo" id="denil">
+  <div class="conteneur labo-grille">
+    <header class="labo-tete">
+      <p class="labo-num">05 / 05</p>
+      <p class="labo-sur">Laboratoire</p>
+      <h2 data-anime="lignes">Denil</h2>
+      <p class="labo-credit">Réalisé par Italia Dental · 3 photos</p>
+    </header>
+    <ul class="labo-photos">
+      <li class="labo-photo labo-photo--0" id="denil-1">
+        <button type="button" class="labo-ouvrir" data-visionneuse="denil-1" aria-label="Agrandir la photo : Laboratoire Denil : postes de travail face aux fenêtres">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/denil-1-1600.webp" srcset="/assets/images/denil-1-480.webp 480w, /assets/images/denil-1-960.webp 960w, /assets/images/denil-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 60vw" alt="Laboratoire Denil : postes de travail face aux fenêtres" width="1600" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="labo-photo labo-photo--1" id="denil-2">
+        <button type="button" class="labo-ouvrir" data-visionneuse="denil-2" aria-label="Agrandir la photo : Laboratoire Denil : vue d&#39;ensemble derrière la cloison vitrée">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/denil-3-1600.webp" srcset="/assets/images/denil-3-480.webp 480w, /assets/images/denil-3-960.webp 960w, /assets/images/denil-3-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Laboratoire Denil : vue d&#39;ensemble derrière la cloison vitrée" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li><li class="labo-photo labo-photo--2" id="denil-3">
+        <button type="button" class="labo-ouvrir" data-visionneuse="denil-3" aria-label="Agrandir la photo : Laboratoire Denil : poste de travail et sièges">
+          <figure class="media labo-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/denil-2-1600.webp" srcset="/assets/images/denil-2-480.webp 480w, /assets/images/denil-2-960.webp 960w, /assets/images/denil-2-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Laboratoire Denil : poste de travail et sièges" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </button>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="re-refs fond-blanc" id="references">
+  <div class="conteneur re-refs-grille">
+    <h2 data-anime="lignes">Parmi nos références</h2>
+    <ul class="re-logos" data-anime="cascade">
+      <li><figure class="media re-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ref-denil-320.webp" srcset="/assets/images/ref-denil-160.webp 160w, /assets/images/ref-denil-320.webp 320w" sizes="200px" alt="Dental lab Denil" width="320" height="232" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+      <li><figure class="media re-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ref-foch-320.webp" srcset="/assets/images/ref-foch-160.webp 160w, /assets/images/ref-foch-320.webp 320w" sizes="200px" alt="Fondation Foch" width="320" height="99" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+      <li><figure class="media re-logo" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ref-paris-descartes-320.webp" srcset="/assets/images/ref-paris-descartes-160.webp 160w, /assets/images/ref-paris-descartes-320.webp 320w" sizes="200px" alt="Université Paris Descartes, faculté de chirurgie dentaire" width="320" height="180" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+    </ul>
+  </div>
+</section>
+<section class="carte-appel conteneur" id="contact">
+  <div class="carte-appel-boite">
+    <h2 data-anime="lignes">Votre laboratoire, le prochain sur cette page ?</h2>
+    <p>Création ou rénovation : l&#39;étude commence par un déplacement chez vous.</p>
+    <p><a href="/contact?projet=creation#etude" class="bouton" data-libelle="Contact">Demander une étude</a></p>
+  </div>
+</section>
+<div class="visionneuse" data-visionneuse-fenetre data-recouvrement role="dialog" aria-modal="true" aria-label="Visionneuse" hidden>
+  <figure class="visionneuse-cadre" data-visionneuse-cadre><figcaption data-visionneuse-legende></figcaption></figure>
+  <button type="button" class="visionneuse-btn visionneuse-prec" data-visionneuse-prec aria-label="Photo précédente">←</button>
+  <button type="button" class="visionneuse-btn visionneuse-suiv" data-visionneuse-suiv aria-label="Photo suivante">→</button>
+  <button type="button" class="visionneuse-fermer" data-visionneuse-fermer>Fermer</button>
+</div>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div>
+      <img class="pied-logo" src="/assets/images/logo-entete-clair.png" alt="Labo Perspectives" width="122" height="64" loading="lazy">
+      <p>Conception, aménagement et installation de laboratoires de prothèse dentaire depuis 40 ans : étude, plan 3D avec rendu, plan 2D et devis, fabrication et suivi de chantier. Esbly (77).</p>
+    </div>
+    <div>
+      <p><strong>Coordonnées</strong></p>
+      <p>58, rue Gambetta, 77450 Esbly<br><a href="tel:+33160042263">01 60 04 22 63</a> · Portable <a href="tel:+33613245187">06 13 24 51 87</a><br><a href="mailto:psevin@laboperspectives.fr">psevin@laboperspectives.fr</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p><strong>Sommaire</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/savoir-faire" data-libelle="Savoir-faire">Savoir-faire</a></li><li><a href="/realisations" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li><a href="/partenaires" data-libelle="Partenaires">Partenaires</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · à compléter</p><p>Politique de confidentialité · à compléter</p><p>Maquette de travail : les informations marquées « à compléter » seront fournies par Labo Perspectives.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33160042263">Appeler</a>
+  <a class="bouton" href="/contact#etude" data-libelle="Contact">Demander une étude</a>
+</div>
+</body>
+</html>
